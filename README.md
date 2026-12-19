@@ -18,9 +18,9 @@
   <a href="./CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square" alt="PRs Welcome"></a>
 </p>
 
-> A curated shelf of **219 useful web tools, AI apps, open-source projects, and fun corners of the internet** — handpicked and kept fresh.
+> The best of the web hides in corners — here are **219 dusted-off finds**: sharp AI tools, open-source projects, and delightful little websites.
 
-🔎 **Want to search & filter faster?** Open [WebGems](https://kyanoboi.github.io/web-tools-collection/) — instant search, tags, dark mode, and local bookmarks.
+🔎 **Explore faster:** Visit [WebGems](https://kyanoboi.github.io/web-tools-collection/) for instant search, tags, dark mode, and local bookmarks.
 
 ---
 

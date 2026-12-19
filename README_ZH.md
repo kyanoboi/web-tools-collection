@@ -18,9 +18,9 @@
   <a href="./CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square" alt="PRs Welcome"></a>
 </p>
 
-> 收录 **219 个好用、有趣、值得留下的网站**，涵盖 AI 工具、开源软件、效率神器与学习资料，持续精选更新。
+> 互联网很大，好玩的都在角落——这里收藏了 **219 件闪光展品**：从硬核开源神器、AI 工具到让人会心一笑的小玩具。
 
-🔎 **想更快翻找？** 可以直接打开 [宝藏工具箱](https://kyanoboi.github.io/web-tools-collection/) —— 支持实时搜索、标签筛选、暗色模式与本地收藏。
+🔎 **想更快逛馆？** 直接打开 [网页奇物馆](https://kyanoboi.github.io/web-tools-collection/) —— 实时搜索、标签筛选、暗色模式与本地收藏。
 
 ---
 

@@ -131,18 +131,18 @@ def render_readme(data: dict, lang: str) -> str:
     # Intro
     if lang == "en":
         lines.append(
-            f"> A curated shelf of **{total} useful web tools, AI apps, open-source projects, "
-            f"and fun corners of the internet** — handpicked and kept fresh."
+            f"> The best of the web hides in corners — here are **{total} dusted-off finds**: "
+            f"sharp AI tools, open-source projects, and delightful little websites."
         )
         lines.append("")
-        lines.append(f"🔎 **Want to search & filter faster?** Open [WebGems]({homepage}) — instant search, tags, dark mode, and local bookmarks.")
+        lines.append(f"🔎 **Explore faster:** Visit [WebGems]({homepage}) for instant search, tags, dark mode, and local bookmarks.")
     else:
         lines.append(
-            f"> 收录 **{total} 个好用、有趣、值得留下的网站**，"
-            f"涵盖 AI 工具、开源软件、效率神器与学习资料，持续精选更新。"
+            f"> 互联网很大，好玩的都在角落——这里收藏了 **{total} 件闪光展品**："
+            f"从硬核开源神器、AI 工具到让人会心一笑的小玩具。"
         )
         lines.append("")
-        lines.append(f"🔎 **想更快翻找？** 可以直接打开 [宝藏工具箱]({homepage}) —— 支持实时搜索、标签筛选、暗色模式与本地收藏。")
+        lines.append(f"🔎 **想更快逛馆？** 直接打开 [网页奇物馆]({homepage}) —— 实时搜索、标签筛选、暗色模式与本地收藏。")
     lines.append("")
     lines.append("---")
     lines.append("")
