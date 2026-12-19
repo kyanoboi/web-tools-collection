@@ -103,7 +103,7 @@ def render_readme(data: dict, lang: str) -> str:
     # Banner
     lines.append('<p align="center">')
     lines.append('  <a href="https://github.com/kyanoboi/web-tools-collection">')
-    lines.append('    <img src="./assets/banner.svg" alt="Kyanoboi\'s Toolbox Banner" width="100%">')
+    lines.append('    <img src="./assets/banner.svg" alt="WebGems Banner" width="100%">')
     lines.append('  </a>')
     lines.append('</p>')
     lines.append("")
@@ -131,18 +131,18 @@ def render_readme(data: dict, lang: str) -> str:
     # Intro
     if lang == "en":
         lines.append(
-            f"> Hi, I'm [kyanoboi](https://github.com/kyanoboi)! This is my personal shelf of **{total} useful web tools, "
-            f"AI apps, open-source projects, and fun corners of the internet** — updated as I find gems worth keeping."
+            f"> A curated shelf of **{total} useful web tools, AI apps, open-source projects, "
+            f"and fun corners of the internet** — handpicked and kept fresh."
         )
         lines.append("")
-        lines.append(f"🔎 **Want to search & filter faster?** Open [Kyanoboi's Toolbox]({homepage}) — instant search, tags, dark mode, and local bookmarks.")
+        lines.append(f"🔎 **Want to search & filter faster?** Open [WebGems]({homepage}) — instant search, tags, dark mode, and local bookmarks.")
     else:
         lines.append(
-            f"> 你好，我是 [kyanoboi](https://github.com/kyanoboi)！这里是我平时顺手收藏的 **{total} 个好用、有趣、值得留下的网站**，"
-            f"涵盖 AI 工具、开源软件、效率神器与学习资料，持续更新中。"
+            f"> 收录 **{total} 个好用、有趣、值得留下的网站**，"
+            f"涵盖 AI 工具、开源软件、效率神器与学习资料，持续精选更新。"
         )
         lines.append("")
-        lines.append(f"🔎 **想更快翻找？** 可以直接打开 [kyanoboi 的百宝箱]({homepage}) —— 支持实时搜索、标签筛选、暗色模式与本地收藏。")
+        lines.append(f"🔎 **想更快翻找？** 可以直接打开 [宝藏工具箱]({homepage}) —— 支持实时搜索、标签筛选、暗色模式与本地收藏。")
     lines.append("")
     lines.append("---")
     lines.append("")

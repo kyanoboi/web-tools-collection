@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://github.com/kyanoboi/web-tools-collection">
-    <img src="./assets/banner.svg" alt="Kyanoboi's Toolbox Banner" width="100%">
+    <img src="./assets/banner.svg" alt="WebGems Banner" width="100%">
   </a>
 </p>
 
@@ -18,9 +18,9 @@
   <a href="./CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square" alt="PRs Welcome"></a>
 </p>
 
-> 你好，我是 [kyanoboi](https://github.com/kyanoboi)！这里是我平时顺手收藏的 **219 个好用、有趣、值得留下的网站**，涵盖 AI 工具、开源软件、效率神器与学习资料，持续更新中。
+> 收录 **219 个好用、有趣、值得留下的网站**，涵盖 AI 工具、开源软件、效率神器与学习资料，持续精选更新。
 
-🔎 **想更快翻找？** 可以直接打开 [kyanoboi 的百宝箱](https://kyanoboi.github.io/web-tools-collection/) —— 支持实时搜索、标签筛选、暗色模式与本地收藏。
+🔎 **想更快翻找？** 可以直接打开 [宝藏工具箱](https://kyanoboi.github.io/web-tools-collection/) —— 支持实时搜索、标签筛选、暗色模式与本地收藏。
 
 ---
 

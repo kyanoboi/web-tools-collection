@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://github.com/kyanoboi/web-tools-collection">
-    <img src="./assets/banner.svg" alt="Kyanoboi's Toolbox Banner" width="100%">
+    <img src="./assets/banner.svg" alt="WebGems Banner" width="100%">
   </a>
 </p>
 
@@ -18,9 +18,9 @@
   <a href="./CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square" alt="PRs Welcome"></a>
 </p>
 
-> Hi, I'm [kyanoboi](https://github.com/kyanoboi)! This is my personal shelf of **219 useful web tools, AI apps, open-source projects, and fun corners of the internet** — updated as I find gems worth keeping.
+> A curated shelf of **219 useful web tools, AI apps, open-source projects, and fun corners of the internet** — handpicked and kept fresh.
 
-🔎 **Want to search & filter faster?** Open [Kyanoboi's Toolbox](https://kyanoboi.github.io/web-tools-collection/) — instant search, tags, dark mode, and local bookmarks.
+🔎 **Want to search & filter faster?** Open [WebGems](https://kyanoboi.github.io/web-tools-collection/) — instant search, tags, dark mode, and local bookmarks.
 
 ---
 
