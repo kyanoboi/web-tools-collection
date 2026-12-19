@@ -103,7 +103,7 @@ def render_readme(data: dict, lang: str) -> str:
     # Banner
     lines.append('<p align="center">')
     lines.append('  <a href="https://github.com/kyanoboi/web-tools-collection">')
-    lines.append('    <img src="./assets/banner.svg" alt="Web Tools Collection Banner" width="100%">')
+    lines.append('    <img src="./assets/banner.svg" alt="Kyanoboi\'s Toolbox Banner" width="100%">')
     lines.append('  </a>')
     lines.append('</p>')
     lines.append("")
@@ -111,9 +111,9 @@ def render_readme(data: dict, lang: str) -> str:
     # Language switch + badges
     lines.append('<p align="center">')
     if lang == "en":
-        lines.append('  <strong>English</strong> · <a href="./README_ZH.md">简体中文</a> · <a href="./docs/index.html">Live Directory Source</a> · <a href="' + homepage + '">Searchable Web App</a>')
+        lines.append('  <strong>English</strong> · <a href="./README_ZH.md">简体中文</a> · <a href="' + homepage + '">Browse &amp; Search Online</a>')
     else:
-        lines.append('  <a href="./README.md">English</a> · <strong>简体中文</strong> · <a href="./docs/index.html">在线导航源码</a> · <a href="' + homepage + '">可搜索导航站</a>')
+        lines.append('  <a href="./README.md">English</a> · <strong>简体中文</strong> · <a href="' + homepage + '">打开在线搜索版</a>')
     lines.append('</p>')
     lines.append("")
 
@@ -131,18 +131,18 @@ def render_readme(data: dict, lang: str) -> str:
     # Intro
     if lang == "en":
         lines.append(
-            f"> A bilingual (EN/ZH) curated collection of **{total} useful web tools, AI apps, open-source software, "
-            f"learning resources, and delightful websites** — cleaned, categorized, tagged, and checked for dead links."
+            f"> Hi, I'm [kyanoboi](https://github.com/kyanoboi)! This is my personal shelf of **{total} useful web tools, "
+            f"AI apps, open-source projects, and fun corners of the internet** — updated as I find gems worth keeping."
         )
         lines.append("")
-        lines.append(f"🔎 **Prefer instant search & tag filtering?** Try the [searchable navigation site]({homepage}) (supports English / 中文 switching, dark mode, and bookmarks).")
+        lines.append(f"🔎 **Want to search & filter faster?** Open [Kyanoboi's Toolbox]({homepage}) — instant search, tags, dark mode, and local bookmarks.")
     else:
         lines.append(
-            f"> 面向全球的中英双语精选导航，收录 **{total} 个高价值 AI 工具、开源软件、在线效率神器、"
-            f"学习资源与有趣网站**——统一排版、清晰分类、标签筛选、定期死链检测。"
+            f"> 你好，我是 [kyanoboi](https://github.com/kyanoboi)！这里是我平时顺手收藏的 **{total} 个好用、有趣、值得留下的网站**，"
+            f"涵盖 AI 工具、开源软件、效率神器与学习资料，持续更新中。"
         )
         lines.append("")
-        lines.append(f"🔎 **想要更快的体验？** 欢迎使用 [可搜索网页导航站]({homepage})（支持中英切换、实时搜索、标签筛选、暗色模式与本地收藏）。")
+        lines.append(f"🔎 **想更快翻找？** 可以直接打开 [kyanoboi 的百宝箱]({homepage}) —— 支持实时搜索、标签筛选、暗色模式与本地收藏。")
     lines.append("")
     lines.append("---")
     lines.append("")

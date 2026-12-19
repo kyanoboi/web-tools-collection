@@ -1,11 +1,11 @@
 <p align="center">
   <a href="https://github.com/kyanoboi/web-tools-collection">
-    <img src="./assets/banner.svg" alt="Web Tools Collection Banner" width="100%">
+    <img src="./assets/banner.svg" alt="Kyanoboi's Toolbox Banner" width="100%">
   </a>
 </p>
 
 <p align="center">
-  <strong>English</strong> · <a href="./README_ZH.md">简体中文</a> · <a href="./docs/index.html">Live Directory Source</a> · <a href="https://kyanoboi.github.io/web-tools-collection/">Searchable Web App</a>
+  <strong>English</strong> · <a href="./README_ZH.md">简体中文</a> · <a href="https://kyanoboi.github.io/web-tools-collection/">Browse &amp; Search Online</a>
 </p>
 
 <p align="center">
@@ -18,9 +18,9 @@
   <a href="./CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square" alt="PRs Welcome"></a>
 </p>
 
-> A bilingual (EN/ZH) curated collection of **219 useful web tools, AI apps, open-source software, learning resources, and delightful websites** — cleaned, categorized, tagged, and checked for dead links.
+> Hi, I'm [kyanoboi](https://github.com/kyanoboi)! This is my personal shelf of **219 useful web tools, AI apps, open-source projects, and fun corners of the internet** — updated as I find gems worth keeping.
 
-🔎 **Prefer instant search & tag filtering?** Try the [searchable navigation site](https://kyanoboi.github.io/web-tools-collection/) (supports English / 中文 switching, dark mode, and bookmarks).
+🔎 **Want to search & filter faster?** Open [Kyanoboi's Toolbox](https://kyanoboi.github.io/web-tools-collection/) — instant search, tags, dark mode, and local bookmarks.
 
 ---
 
