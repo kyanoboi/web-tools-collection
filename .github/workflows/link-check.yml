@@ -1,0 +1,42 @@
+name: Link Check
+
+on:
+  schedule:
+    # Run every Monday at 03:00 UTC
+    - cron: "0 3 * * 1"
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - "data/resources.json"
+      - "README.md"
+      - "README_ZH.md"
+
+permissions:
+  contents: read
+
+jobs:
+  check-links:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Validate dataset and generated outputs
+        run: python3 scripts/build.py
+
+      - name: Check links with Lychee
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: >-
+            --verbose
+            --no-progress
+            --max-retries 2
+            --timeout 20
+            --accept 200..299,403,429
+            --exclude-mail
+            --exclude "api\.star-history\.com"
+            --exclude "img\.shields\.io"
+            --exclude "star-history\.com"
+            --exclude "kyanoboi\.github\.io"
+            README.md
+          fail: false

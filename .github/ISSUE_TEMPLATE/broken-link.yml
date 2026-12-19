@@ -1,0 +1,26 @@
+name: "🔗 Broken or Outdated Link / 失效链接反馈"
+description: Report a dead, discontinued, or misleading link. / 报告无法访问、停运或描述有误的链接。
+title: "[Broken Link] "
+labels: ["broken-link"]
+body:
+  - type: input
+    id: resource
+    attributes:
+      label: Resource Name / 资源名称
+      placeholder: e.g., Example Tool
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Broken URL / 失效链接
+      placeholder: https://example.com/
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details / 问题说明
+      placeholder: 404, domain parked, discontinued, or suggested replacement URL...
+    validations:
+      required: true
