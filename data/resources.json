@@ -1,0 +1,3371 @@
+{
+  "meta": {
+    "repo": "kyanoboi/web-tools-collection",
+    "title_en": "Web Tools Collection",
+    "title_zh": "精选实用网站与工具合集",
+    "homepage": "https://kyanoboi.github.io/web-tools-collection/",
+    "updated": "2026-12-19"
+  },
+  "tags": {
+    "oss": {
+      "en": "OSS",
+      "zh": "开源"
+    },
+    "free": {
+      "en": "Free",
+      "zh": "免费"
+    },
+    "web": {
+      "en": "Web",
+      "zh": "网页"
+    },
+    "local": {
+      "en": "Local",
+      "zh": "本地"
+    },
+    "desktop": {
+      "en": "Desktop",
+      "zh": "桌面"
+    },
+    "cli": {
+      "en": "CLI",
+      "zh": "命令行"
+    },
+    "zh": {
+      "en": "ZH",
+      "zh": "中文"
+    },
+    "en": {
+      "en": "EN",
+      "zh": "英文"
+    }
+  },
+  "categories": [
+    {
+      "id": "ai",
+      "icon": "🤖",
+      "name_en": "AI Tools & Agents",
+      "name_zh": "AI 工具与智能体",
+      "desc_en": "AI apps, agents, MCP tooling, prompt collections, and learning resources.",
+      "desc_zh": "AI 应用、智能体、MCP 工具链、提示词合集与学习资源。",
+      "subcategories": [
+        {
+          "id": "ai-apps",
+          "name_en": "AI Apps & Generators",
+          "name_zh": "AI 应用与生成工具"
+        },
+        {
+          "id": "ai-agents",
+          "name_en": "Agents, MCP & Dev Platforms",
+          "name_zh": "Agent、MCP 与开发平台"
+        },
+        {
+          "id": "ai-learn",
+          "name_en": "Prompts, Guides & Checks",
+          "name_zh": "提示词、教程与检测工具"
+        }
+      ]
+    },
+    {
+      "id": "productivity",
+      "icon": "🧰",
+      "name_en": "Online Utilities & Productivity",
+      "name_zh": "在线效率与办公工具",
+      "desc_en": "Browser-based helpers for files, PDFs, media, networking, and daily work.",
+      "desc_zh": "文档、PDF、音视频处理、网络隐私与日常高效工具。",
+      "subcategories": [
+        {
+          "id": "file-pdf",
+          "name_en": "Documents, PDF & Office",
+          "name_zh": "文档、PDF 与办公"
+        },
+        {
+          "id": "media-tools",
+          "name_en": "Image, Video & FFmpeg",
+          "name_zh": "图片、视频与音视频"
+        },
+        {
+          "id": "web-privacy",
+          "name_en": "Web Utilities & Privacy",
+          "name_zh": "在线实用与隐私工具"
+        },
+        {
+          "id": "desktop-apps",
+          "name_en": "Desktop & System Utilities",
+          "name_zh": "桌面与系统神器"
+        }
+      ]
+    },
+    {
+      "id": "dev",
+      "icon": "🛠️",
+      "name_en": "Developer Tools & Open Source",
+      "name_zh": "开发工具与开源项目",
+      "desc_en": "UI libraries, runtimes, IDEs, networking tools, and handy developer repos.",
+      "desc_zh": "UI 组件库、运行时、IDE、运维调试与开源工具。",
+      "subcategories": [
+        {
+          "id": "ui-kits",
+          "name_en": "UI Frameworks & Components",
+          "name_zh": "UI 框架与组件库"
+        },
+        {
+          "id": "runtimes-ides",
+          "name_en": "Runtimes, IDEs & Engines",
+          "name_zh": "运行时、IDE 与核心工具"
+        },
+        {
+          "id": "devops-debug",
+          "name_en": "DevOps, Debugging & Networking",
+          "name_zh": "运维、调试与网络"
+        },
+        {
+          "id": "open-scripts",
+          "name_en": "Code Utilities & Scripts",
+          "name_zh": "实用开源项目与脚本"
+        }
+      ]
+    },
+    {
+      "id": "design-3d",
+      "icon": "🎨",
+      "name_en": "Design, Media & Web 3D",
+      "name_zh": "设计、创意与 Web 3D",
+      "desc_en": "Creative editors, icons, motion tools, Web 3D engines, and soundscapes.",
+      "desc_zh": "设计编辑器、图标素材、动画创意、Web 3D 与白噪音。",
+      "subcategories": [
+        {
+          "id": "design-creative",
+          "name_en": "Design & Visual Creativity",
+          "name_zh": "设计与视觉创意"
+        },
+        {
+          "id": "web-3d",
+          "name_en": "Web 3D, CAD & Graphics",
+          "name_zh": "Web 3D、CAD 与图形"
+        },
+        {
+          "id": "audio-noise",
+          "name_en": "Sound Effects & Ambient Audio",
+          "name_zh": "音效与白噪音"
+        }
+      ]
+    },
+    {
+      "id": "learning",
+      "icon": "📚",
+      "name_en": "Learning, Math & Tech Reading",
+      "name_zh": "学习资源、数学与技术阅读",
+      "desc_en": "Interactive courses, open books, math visualizations, and engineering blogs.",
+      "desc_zh": "互动课程、开源电子书、数学可视化与技术博客。",
+      "subcategories": [
+        {
+          "id": "math-science",
+          "name_en": "Math, Algorithms & Physics",
+          "name_zh": "数学、算法与物理"
+        },
+        {
+          "id": "books-courses",
+          "name_en": "Books, Tutorials & Courses",
+          "name_zh": "教程、电子书与互动课程"
+        },
+        {
+          "id": "blogs-docs",
+          "name_en": "Engineering Blogs & Guides",
+          "name_zh": "技术博客、架构与面试指南"
+        }
+      ]
+    },
+    {
+      "id": "data-indie",
+      "icon": "🌍",
+      "name_en": "Data, Maps & Indie Dev",
+      "name_zh": "数据地图与独立开发",
+      "desc_en": "Live global dashboards, map visualizers, and tools for indie makers.",
+      "desc_zh": "全球数据平台、实时地图看板与独立开发出海工具。",
+      "subcategories": [
+        {
+          "id": "data-maps",
+          "name_en": "Data, Maps & Dashboards",
+          "name_zh": "数据平台、地图与看板"
+        },
+        {
+          "id": "indie-dev",
+          "name_en": "Indie Dev & Global Launch",
+          "name_zh": "独立开发与出海工具"
+        }
+      ]
+    },
+    {
+      "id": "fun",
+      "icon": "😄",
+      "name_en": "Fun, Games & Exploration",
+      "name_zh": "趣味网站、游戏与探索",
+      "desc_en": "Delightful interactive sites, retro emulators, stories, and curiosities.",
+      "desc_zh": "好玩的互动体验、复古模拟器、故事与趣味百科。",
+      "subcategories": [
+        {
+          "id": "interactive-games",
+          "name_en": "Interactive Web & Games",
+          "name_zh": "交互体验与小游戏"
+        },
+        {
+          "id": "culture-misc",
+          "name_en": "Culture, Stories & Curiosities",
+          "name_zh": "文化、故事与趣味百科"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "cat": "ai",
+      "sub": "ai-apps",
+      "name_en": "Humanize AI",
+      "name_zh": "Humanize AI",
+      "url": "https://humanize.im/zh-CN",
+      "desc_en": "Free online tool to make AI-generated text read more naturally.",
+      "desc_zh": "免费在线 AI 文本润色与人性化工具。",
+      "tags": [
+        "free",
+        "web",
+        "zh"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "ai",
+      "sub": "ai-apps",
+      "name_en": "Dictionary by GPT-4",
+      "name_zh": "GPT-4 英语词典",
+      "url": "https://ceelog.github.io/DictionaryByGPT4/index.html",
+      "desc_en": "GPT-4 generated English vocabulary dictionary covering 8,000+ common words.",
+      "desc_zh": "GPT-4 生成的英语词典，收录 8,000+ 常用单词。",
+      "tags": [
+        "oss",
+        "free",
+        "web",
+        "zh"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "ai",
+      "sub": "ai-apps",
+      "name_en": "AI Background Removal",
+      "name_zh": "AI 在线抠图",
+      "url": "https://modelscope.cn/studios/AI-ModelScope/background-removal",
+      "desc_en": "ModelScope studio for quick automatic image background removal.",
+      "desc_zh": "魔搭社区在线 AI 自动抠图工具。",
+      "tags": [
+        "free",
+        "web",
+        "zh"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "ai",
+      "sub": "ai-apps",
+      "name_en": "MagicMirror",
+      "name_zh": "MagicMirror",
+      "url": "https://github.com/idootop/MagicMirror",
+      "desc_en": "Open-source AI face-swapping tool.",
+      "desc_zh": "开源 AI 换脸工具。",
+      "tags": [
+        "oss",
+        "desktop"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "ai",
+      "sub": "ai-apps",
+      "name_en": "AI Speaking Practice",
+      "name_zh": "AI 口语对话练习",
+      "url": "https://duck.orenoid.com/",
+      "desc_en": "AI-powered English speaking and conversation practice app.",
+      "desc_zh": "基于 AI 的英语口语对话练习应用。",
+      "tags": [
+        "free",
+        "web"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "ai",
+      "sub": "ai-apps",
+      "name_en": "AI GIF Face Swap",
+      "name_zh": "AI GIF 换脸",
+      "url": "https://aigif.net/",
+      "desc_en": "Search GIFs and apply AI face swapping online.",
+      "desc_zh": "在线 GIF 动图搜索与换脸工具。",
+      "tags": [
+        "web"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "ai",
+      "sub": "ai-apps",
+      "name_en": "Free AI OCR",
+      "name_zh": "免费 AI OCR",
+      "url": "https://functions-ocr.edgeone.app/",
+      "desc_en": "Free online image-to-text OCR powered by AI.",
+      "desc_zh": "在线免费 AI 图片文字识别工具。",
+      "tags": [
+        "free",
+        "web"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "ai",
+      "sub": "ai-apps",
+      "name_en": "Colorify AI Palette",
+      "name_zh": "AI 调色盘",
+      "url": "https://colorify.rocks/",
+      "desc_en": "AI-assisted color palette generation tool.",
+      "desc_zh": "AI 辅助配色与调色盘工具。",
+      "tags": [
+        "web"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "ai",
+      "sub": "ai-apps",
+      "name_en": "Raphael AI",
+      "name_zh": "Raphael AI",
+      "url": "https://raphael.app/zh",
+      "desc_en": "Free AI image generator powered by FLUX.1-dev.",
+      "desc_zh": "基于 FLUX.1-dev 的免费 AI 图像生成工具。",
+      "tags": [
+        "free",
+        "web",
+        "zh"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "ai",
+      "sub": "ai-apps",
+      "name_en": "Podcast Transcriber",
+      "name_zh": "播客转文字",
+      "url": "https://podcast.zeabur.app/",
+      "desc_en": "Whisper-based podcast/audio transcription and summarization web app.",
+      "desc_zh": "基于 Whisper 的播客/音频转录与摘要工具。",
+      "tags": [
+        "free",
+        "web",
+        "zh"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "ai",
+      "sub": "ai-apps",
+      "name_en": "AI Image Editor",
+      "name_zh": "AI 图像编辑",
+      "url": "https://aiimageeditor.me/",
+      "desc_en": "All-in-one AI image enhancement, watermark removal, and style transfer.",
+      "desc_zh": "在线 AI 图片增强、去水印与风格转换。",
+      "tags": [
+        "web"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "ai",
+      "sub": "ai-apps",
+      "name_en": "Belindoc",
+      "name_zh": "Belindoc",
+      "url": "https://belindoc.com/zh",
+      "desc_en": "AI-powered document translation preserving layout.",
+      "desc_zh": "保留排版的 AI 文档翻译平台。",
+      "tags": [
+        "web",
+        "zh"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "ai",
+      "sub": "ai-apps",
+      "name_en": "Google AI Studio Image Gen",
+      "name_zh": "Google 文生图",
+      "url": "https://aistudio.google.com/prompts/new_image",
+      "desc_en": "Generate images directly inside Google AI Studio.",
+      "desc_zh": "Google AI Studio 官方文生图体验入口。",
+      "tags": [
+        "free",
+        "web"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "ai",
+      "sub": "ai-apps",
+      "name_en": "ClearCat Watermark Remover",
+      "name_zh": "AI 智能去水印",
+      "url": "https://clearcat.lingxiangtools.top/",
+      "desc_en": "Online AI-powered image watermark removal tool.",
+      "desc_zh": "在线 AI 智能去除图片水印工具。",
+      "tags": [
+        "web",
+        "zh"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "ai",
+      "sub": "ai-apps",
+      "name_en": "AI Comic Builder",
+      "name_zh": "AI 漫剧生成器",
+      "url": "https://github.com/twwch/AIComicBuilder",
+      "desc_en": "End-to-end AI pipeline turning scripts into animated comic videos.",
+      "desc_zh": "从剧本到动画视频的全自动 AI 漫剧生成流水线。",
+      "tags": [
+        "oss"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "ai",
+      "sub": "ai-apps",
+      "name_en": "Remove-AI-Watermarks",
+      "name_zh": "Remove-AI-Watermarks",
+      "url": "https://github.com/wiltodelta/remove-ai-watermarks",
+      "desc_en": "Python package and CLI to remove visible and invisible AI watermarks (incl. SynthID).",
+      "desc_zh": "移除 AI 图片可见及不可见水印（如 SynthID）的 CLI 与 Python 库。",
+      "tags": [
+        "oss",
+        "cli",
+        "local"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "ai",
+      "sub": "ai-apps",
+      "name_en": "CozyClay",
+      "name_zh": "CozyClay",
+      "url": "https://github.com/NomaDamas/CozyClay",
+      "desc_en": "Browser 3D staging, posing, and camera control studio for guided AI video generation.",
+      "desc_zh": "浏览器内搭建场景、摆放姿势与编排运镜，辅助 AI 视频精准生成。",
+      "tags": [
+        "oss",
+        "web"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "ai",
+      "sub": "ai-apps",
+      "name_en": "video-ai-talking",
+      "name_zh": "video-ai-talking",
+      "url": "https://github.com/yizhi-chengzi/video-ai-talking",
+      "desc_en": "Open-source web app turning scripts into talking-head videos.",
+      "desc_zh": "输入文案即可生成真人口播视频的开源 Web 应用。",
+      "tags": [
+        "oss",
+        "web"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "ai",
+      "sub": "ai-apps",
+      "name_en": "DeepPDF Translator",
+      "name_zh": "PDF 翻译",
+      "url": "https://deeppdf.ai/pdf-translator",
+      "desc_en": "AI PDF translator that preserves original document layout.",
+      "desc_zh": "保留原排版的在线 PDF 翻译网站。",
+      "tags": [
+        "web"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "ai",
+      "sub": "ai-apps",
+      "name_en": "MidJourney Sref",
+      "name_zh": "MidJourney Sref",
+      "url": "https://midjourneysref.com/",
+      "desc_en": "Curated gallery of MidJourney style reference (--sref) codes.",
+      "desc_zh": "MidJourney 风格参数（Sref）精选收集站。",
+      "tags": [
+        "free",
+        "web"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "ai",
+      "sub": "ai-agents",
+      "name_en": "MCPFlow",
+      "name_zh": "MCPFlow",
+      "url": "https://mcpflow.io/home",
+      "desc_en": "Directory for discovering Model Context Protocol (MCP) servers.",
+      "desc_zh": "MCP 服务与生态目录站。",
+      "tags": [
+        "free",
+        "web"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "ai",
+      "sub": "ai-agents",
+      "name_en": "Unla",
+      "name_zh": "Unla",
+      "url": "https://github.com/AmoyLab/Unla",
+      "desc_en": "Go gateway that transforms existing REST APIs into MCP servers.",
+      "desc_zh": "将现有 API 快速转换为 MCP 服务的 Go 语言网关。",
+      "tags": [
+        "oss",
+        "cli"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "ai",
+      "sub": "ai-agents",
+      "name_en": "Page Agent",
+      "name_zh": "Page Agent",
+      "url": "https://github.com/alibaba/page-agent",
+      "desc_en": "Drop-in JS library enabling natural-language control of any web page.",
+      "desc_zh": "插入网页即可用自然语言操控页面交互与总结的 JS 库。",
+      "tags": [
+        "oss",
+        "web"
+      ],
+      "featured": true
+    },
+    {
+      "cat": "ai",
+      "sub": "ai-agents",
+      "name_en": "CopilotKit",
+      "name_zh": "CopilotKit",
+      "url": "https://github.com/CopilotKit/CopilotKit",
+      "desc_en": "React UI infrastructure for building AI copilots and in-app chatbots.",
+      "desc_zh": "构建 AI Copilot 与应用内聊天机器人的 React UI 基础设施。",
+      "tags": [
+        "oss"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "ai",
+      "sub": "ai-agents",
+      "name_en": "gpt-frontend-code-gen",
+      "name_zh": "gpt-frontend-code-gen",
+      "url": "https://github.com/bravekingzhang/gpt-frontend-code-gen",
+      "desc_en": "AI-assisted frontend page and component code generator.",
+      "desc_zh": "前端页面与组件 AI 代码生成工具。",
+      "tags": [
+        "oss"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "ai",
+      "sub": "ai-agents",
+      "name_en": "GraphRAG",
+      "name_zh": "GraphRAG",
+      "url": "https://microsoft.github.io/graphrag/",
+      "desc_en": "Microsoft's knowledge-graph enhanced retrieval-augmented generation framework.",
+      "desc_zh": "微软开源的图数据库检索增强生成（GraphRAG）技术。",
+      "tags": [
+        "oss",
+        "en"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "ai",
+      "sub": "ai-agents",
+      "name_en": "ModelScope",
+      "name_zh": "魔搭社区",
+      "url": "https://modelscope.cn/home",
+      "desc_en": "Open-source AI model hub, datasets, and online demo community.",
+      "desc_zh": "开源 AI 模型托管、数据集与在线体验社区。",
+      "tags": [
+        "free",
+        "web",
+        "zh"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "ai",
+      "sub": "ai-agents",
+      "name_en": "boss-agent-cli",
+      "name_zh": "boss-agent-cli",
+      "url": "https://github.com/can4hou6joeng4/boss-agent-cli",
+      "desc_en": "Agent-first CLI and MCP tool for BOSS Zhipin job search and resume workflows.",
+      "desc_zh": "面向 AI Agent 的 BOSS 直聘 CLI、MCP 工具与简历优化工作流。",
+      "tags": [
+        "oss",
+        "cli",
+        "zh"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "ai",
+      "sub": "ai-agents",
+      "name_en": "MonkeyCode",
+      "name_zh": "MonkeyCode",
+      "url": "https://github.com/chaitin/MonkeyCode",
+      "desc_en": "AI development platform with built-in cloud workspaces and multi-model support.",
+      "desc_zh": "内置云端开发环境与多模型支持的 AI 开发与协作平台。",
+      "tags": [
+        "oss",
+        "web"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "ai",
+      "sub": "ai-agents",
+      "name_en": "Lucarne",
+      "name_zh": "Lucarne",
+      "url": "https://github.com/tuchg/Lucarne",
+      "desc_en": "Bridge local AI agents to WeChat/Telegram for mobile progress tracking and approvals.",
+      "desc_zh": "将本地 AI Agent 接入微信/Telegram，随时查看进度与审批权限。",
+      "tags": [
+        "oss",
+        "zh"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "ai",
+      "sub": "ai-agents",
+      "name_en": "GPT Crawler",
+      "name_zh": "GPT Crawler",
+      "url": "https://github.com/BuilderIO/gpt-crawler",
+      "desc_en": "Crawl any website into structured JSON to build a custom ChatGPT knowledge bot.",
+      "desc_zh": "抓取指定网站生成 JSON 知识库，快速构建专属聊天机器人。",
+      "tags": [
+        "oss",
+        "cli"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "ai",
+      "sub": "ai-agents",
+      "name_en": "Docker Sandboxes",
+      "name_zh": "Docker 沙箱",
+      "url": "https://www.docker.com/products/docker-sandboxes/",
+      "desc_en": "Official Docker sandboxes for isolating AI agents from the host system.",
+      "desc_zh": "Docker 官方沙箱，将 AI Agent 运行环境与宿主机安全隔离。",
+      "tags": [
+        "desktop"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "ai",
+      "sub": "ai-agents",
+      "name_en": "Everything (Puter)",
+      "name_zh": "Everything",
+      "url": "https://github.com/HeyPuter/everything",
+      "desc_en": "Ambitious open project rebuilding dozens of classic apps with AI.",
+      "desc_zh": "用 AI 重写全世界各类常用软件的开源计划，已完成数十款。",
+      "tags": [
+        "oss",
+        "web"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "ai",
+      "sub": "ai-learn",
+      "name_en": "canirun.ai",
+      "name_zh": "canirun.ai",
+      "url": "https://www.canirun.ai/",
+      "desc_en": "Instantly inspect which local LLMs and AI models your hardware can run.",
+      "desc_zh": "在网页中检测你的设备硬件可流畅运行哪些本地 AI 模型。",
+      "tags": [
+        "free",
+        "web",
+        "local"
+      ],
+      "featured": true
+    },
+    {
+      "cat": "ai",
+      "sub": "ai-learn",
+      "name_en": "MicroGPT",
+      "name_zh": "MicroGPT",
+      "url": "https://growingswe.com/blog/microgpt",
+      "desc_en": "Interactive animated walkthrough explaining ChatGPT via a 200-line Python script.",
+      "desc_zh": "用互动动画拆解 200 行 Python 版 GPT，适合入门大模型原理。",
+      "tags": [
+        "free",
+        "web",
+        "en"
+      ],
+      "featured": true
+    },
+    {
+      "cat": "ai",
+      "sub": "ai-learn",
+      "name_en": "Nano Banana Prompts",
+      "name_zh": "Nano Banana 提示词",
+      "url": "https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts/blob/main/README_zh.md",
+      "desc_en": "Collection of 500+ curated prompts for Nano Banana Pro.",
+      "desc_zh": "500+ Nano Banana Pro 图像模型精选提示词合集。",
+      "tags": [
+        "oss",
+        "free",
+        "zh"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "ai",
+      "sub": "ai-learn",
+      "name_en": "Banana Prompt Quicker",
+      "name_zh": "Banana Prompt Quicker",
+      "url": "https://glidea.github.io/banana-prompt-quicker/#gallery",
+      "desc_en": "Browser extension and gallery for popular AI prompts.",
+      "desc_zh": "收集热门提示词的浏览器扩展与图库。",
+      "tags": [
+        "oss",
+        "free",
+        "web"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "ai",
+      "sub": "ai-learn",
+      "name_en": "whats_ai",
+      "name_zh": "whats_ai",
+      "url": "https://wmyskxz.cn/wiki/whats_ai/",
+      "desc_en": "Beginner-friendly Chinese guide explaining how AI works in plain language.",
+      "desc_zh": "面向普通读者的通俗 AI 原理入门教程。",
+      "tags": [
+        "free",
+        "web",
+        "zh"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "ai",
+      "sub": "ai-learn",
+      "name_en": "Claude Code Interactive Tutorial",
+      "name_zh": "Claude Code 动手教程",
+      "url": "https://claude.nagdy.me/learn/slash-commands/",
+      "desc_en": "Interactive Claude Code tutorial with 11 hands-on exercises.",
+      "desc_zh": "通过 11 个互动小练习掌握 Claude Code 的上手教程。",
+      "tags": [
+        "free",
+        "web",
+        "en"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "ai",
+      "sub": "ai-learn",
+      "name_en": "ClaudeFlag",
+      "name_zh": "ClaudeFlag",
+      "url": "https://claudeflag.com/",
+      "desc_en": "Check whether Claude Code identifies your environment as being in China.",
+      "desc_zh": "检测 Claude Code 是否将当前环境识别为中国用户。",
+      "tags": [
+        "free",
+        "web"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "productivity",
+      "sub": "file-pdf",
+      "name_en": "OnlyOffice Web Comp",
+      "name_zh": "OnlyOffice Web Comp",
+      "url": "https://onlyoffice-web-comp.vercel.app/",
+      "desc_en": "Serverless browser editor for viewing, editing, and converting Word, Excel & PPT.",
+      "desc_zh": "纯前端浏览端文档方案，免后端完成 Office 文件查看、编辑与转换。",
+      "tags": [
+        "oss",
+        "free",
+        "web",
+        "local"
+      ],
+      "featured": true
+    },
+    {
+      "cat": "productivity",
+      "sub": "file-pdf",
+      "name_en": "MarkItDown",
+      "name_zh": "MarkItDown",
+      "url": "https://markitdown.pro/",
+      "desc_en": "Online converter turning Office documents into clean Markdown (Microsoft tech).",
+      "desc_zh": "微软 MarkItDown 在线版，将 Office 文件转为 Markdown。",
+      "tags": [
+        "free",
+        "web"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "productivity",
+      "sub": "file-pdf",
+      "name_en": "bkhtmltopdf",
+      "name_zh": "html 转 pdf",
+      "url": "https://github.com/bkhtmltopdf/bkhtmltopdf",
+      "desc_en": "Open-source HTML-to-PDF conversion tool.",
+      "desc_zh": "开源 HTML 转 PDF 工具。",
+      "tags": [
+        "oss"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "productivity",
+      "sub": "file-pdf",
+      "name_en": "pp2pdf",
+      "name_zh": "pp2pdf",
+      "url": "https://pp2pdf.com/",
+      "desc_en": "Fast online PDF converter and document utility.",
+      "desc_zh": "轻量在线 PDF 转换工具。",
+      "tags": [
+        "web"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "productivity",
+      "sub": "file-pdf",
+      "name_en": "GNU TeXmacs",
+      "name_zh": "GNU TeXmacs",
+      "url": "https://www.texmacs.org/tmweb/home/welcome.en.html",
+      "desc_en": "WYSIWYG cross-platform scientific editor designed for math-heavy documents.",
+      "desc_zh": "跨平台科技文档编辑器，提供数学公式所见即所得排版。",
+      "tags": [
+        "oss",
+        "free",
+        "desktop"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "productivity",
+      "sub": "file-pdf",
+      "name_en": "Drawnix",
+      "name_zh": "Drawnix",
+      "url": "https://github.com/plait-board/drawnix",
+      "desc_en": "Open-source all-in-one whiteboard with mind maps and flowcharts.",
+      "desc_zh": "开源一体化白板工具，支持思维导图与流程图。",
+      "tags": [
+        "oss",
+        "free",
+        "web"
+      ],
+      "featured": true
+    },
+    {
+      "cat": "productivity",
+      "sub": "file-pdf",
+      "name_en": "Floating Hands Whiteboard",
+      "name_zh": "白板工具",
+      "url": "https://floating-hands-whiteboard.vercel.app/",
+      "desc_en": "Minimal web-based interactive whiteboard.",
+      "desc_zh": "简洁的网页手绘白板工具。",
+      "tags": [
+        "free",
+        "web"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "productivity",
+      "sub": "file-pdf",
+      "name_en": "Schemio",
+      "name_zh": "Schemio",
+      "url": "https://github.com/ishubin/schemio",
+      "desc_en": "Web-based visual diagram and interactive architecture editor.",
+      "desc_zh": "基于 Web 的可视化示意图与交互架构编辑器。",
+      "tags": [
+        "oss",
+        "web"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "productivity",
+      "sub": "file-pdf",
+      "name_en": "FossFLOW",
+      "name_zh": "FossFLOW",
+      "url": "https://github.com/stan-smith/FossFLOW",
+      "desc_en": "Open-source tool for drawing isometric network and infrastructure diagrams.",
+      "desc_zh": "开源等距视角网络与基础设施拓扑图绘制工具。",
+      "tags": [
+        "oss",
+        "web"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "productivity",
+      "sub": "file-pdf",
+      "name_en": "dbdiagram",
+      "name_zh": "dbdiagram",
+      "url": "https://dbdiagram.io/home",
+      "desc_en": "Design and visualize database ER diagrams straight from SQL/DBML.",
+      "desc_zh": "输入 SQL/DBML 即可快速生成数据库 ER 图。",
+      "tags": [
+        "web"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "productivity",
+      "sub": "media-tools",
+      "name_en": "FFmpeg Explorer",
+      "name_zh": "FFmpeg Explorer",
+      "url": "https://ffmpeg.lav.io/",
+      "desc_en": "Visual node-based web app that builds complex FFmpeg commands effortlessly.",
+      "desc_zh": "通过可视化界面直观拼接与生成 FFmpeg 命令。",
+      "tags": [
+        "oss",
+        "free",
+        "web"
+      ],
+      "featured": true
+    },
+    {
+      "cat": "productivity",
+      "sub": "media-tools",
+      "name_en": "ffmpeg webCLI",
+      "name_zh": "ffmpeg webCLI",
+      "url": "https://github.com/tejaswigowda/ffmpeg-webCLI",
+      "desc_en": "Fully offline browser video editor powered by ffmpeg.wasm.",
+      "desc_zh": "基于 ffmpeg.wasm 的纯离线浏览器端视频编辑器。",
+      "tags": [
+        "oss",
+        "free",
+        "web",
+        "local"
+      ],
+      "featured": true
+    },
+    {
+      "cat": "productivity",
+      "sub": "media-tools",
+      "name_en": "WatermarkZero",
+      "name_zh": "WatermarkZero",
+      "url": "https://watermarkzero.org/",
+      "desc_en": "Remove visible Gemini image watermarks locally in the browser with zero uploads.",
+      "desc_zh": "纯浏览器本地去除 Gemini 图片水印，无需上传服务器。",
+      "tags": [
+        "free",
+        "web",
+        "local"
+      ],
+      "featured": true
+    },
+    {
+      "cat": "productivity",
+      "sub": "media-tools",
+      "name_en": "TextToSpeech.im",
+      "name_zh": "文本转语音",
+      "url": "https://texttospeech.im/zh-CN",
+      "desc_en": "Free online text-to-speech generator.",
+      "desc_zh": "免费在线文本转语音工具。",
+      "tags": [
+        "free",
+        "web",
+        "zh"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "productivity",
+      "sub": "media-tools",
+      "name_en": "Praises TTS",
+      "name_zh": "跨平台文本转语音",
+      "url": "https://github.com/ElmTran/praises",
+      "desc_en": "Free desktop TTS client supporting multiple voice APIs.",
+      "desc_zh": "免费桌面端跨平台 TTS 工具，支持多 API。",
+      "tags": [
+        "oss",
+        "free",
+        "desktop"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "productivity",
+      "sub": "media-tools",
+      "name_en": "OneImg",
+      "name_zh": "文字转图片",
+      "url": "https://github.com/byodian/oneimg",
+      "desc_en": "Open-source text-to-shareable-image card generator.",
+      "desc_zh": "开源文字转精美卡片图片工具。",
+      "tags": [
+        "oss",
+        "web"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "productivity",
+      "sub": "media-tools",
+      "name_en": "CanvasCast",
+      "name_zh": "CanvasCast",
+      "url": "https://github.com/nine19een/CanvasCast",
+      "desc_en": "Web app for drawing, presenting, and recording whiteboard-style videos.",
+      "desc_zh": "在浏览器直接绘制、演示并录制白板讲解视频。",
+      "tags": [
+        "oss",
+        "web"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "productivity",
+      "sub": "media-tools",
+      "name_en": "Open Screen",
+      "name_zh": "Open Screen",
+      "url": "https://github.com/siddharthvaddem/openscreen",
+      "desc_en": "Cross-platform desktop screen recorder with built-in demo video editing.",
+      "desc_zh": "跨平台桌面录屏与产品演示视频编辑工具。",
+      "tags": [
+        "oss",
+        "desktop"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "productivity",
+      "sub": "media-tools",
+      "name_en": "Recordly",
+      "name_zh": "Recordly",
+      "url": "https://github.com/webadderallorg/Recordly",
+      "desc_en": "Open-source screen recording and editing suite for tutorials and demos.",
+      "desc_zh": "适合教程与产品演示的开源录屏剪辑工具。",
+      "tags": [
+        "oss",
+        "desktop"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "productivity",
+      "sub": "media-tools",
+      "name_en": "WhisperSubTranslate",
+      "name_zh": "WhisperSubTranslate",
+      "url": "https://github.com/Blue-B/WhisperSubTranslate",
+      "desc_en": "Offline Windows tool to transcribe videos to SRT and translate subtitles locally.",
+      "desc_zh": "开源 Windows 工具，本地生成 SRT 字幕并免 API 翻译。",
+      "tags": [
+        "oss",
+        "desktop",
+        "local"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "productivity",
+      "sub": "media-tools",
+      "name_en": "douyin-downloader (Douzy)",
+      "name_zh": "Douzy / 抖音视频下载",
+      "url": "https://github.com/jiji262/douyin-downloader",
+      "desc_en": "Open-source Python script and desktop app for batch downloading Douyin videos.",
+      "desc_zh": "开源抖音视频批量下载工具（含 Python 脚本与桌面应用 Douzy）。",
+      "tags": [
+        "oss",
+        "desktop",
+        "cli",
+        "zh"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "productivity",
+      "sub": "web-privacy",
+      "name_en": "PairDrop",
+      "name_zh": "PairDrop",
+      "url": "https://pairdrop.net/",
+      "desc_en": "AirDrop-inspired local network file sharing right in the browser.",
+      "desc_zh": "类似 AirDrop 的浏览器局域网文件互传工具，免安装即用。",
+      "tags": [
+        "oss",
+        "free",
+        "web",
+        "local"
+      ],
+      "featured": true
+    },
+    {
+      "cat": "productivity",
+      "sub": "web-privacy",
+      "name_en": "JSON4U",
+      "name_zh": "JSON4U 在线 JSON 编辑器",
+      "url": "https://json4u.cn/editor",
+      "desc_en": "Feature-rich online JSON viewer, formatter, and diff editor.",
+      "desc_zh": "功能完善的在线 JSON 编辑、格式化与对比工具。",
+      "tags": [
+        "free",
+        "web",
+        "zh"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "productivity",
+      "sub": "web-privacy",
+      "name_en": "TempMail100",
+      "name_zh": "临时邮箱",
+      "url": "https://tempmail100.com/",
+      "desc_en": "Disposable temporary email service for quick sign-ups.",
+      "desc_zh": "即开即用的临时邮箱服务。",
+      "tags": [
+        "free",
+        "web"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "productivity",
+      "sub": "web-privacy",
+      "name_en": "iframe Generator",
+      "name_zh": "iframe 生成器",
+      "url": "https://iframegenerator.top/",
+      "desc_en": "All-in-one responsive HTML iframe embed generator.",
+      "desc_zh": "一站式 HTML iframe 嵌入代码生成器。",
+      "tags": [
+        "free",
+        "web"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "productivity",
+      "sub": "web-privacy",
+      "name_en": "ScreenSharing.net",
+      "name_zh": "屏幕共享",
+      "url": "https://screensharing.net/",
+      "desc_en": "Share your screen directly from the browser with zero installs.",
+      "desc_zh": "免安装，直接通过浏览器将屏幕分享给他人。",
+      "tags": [
+        "free",
+        "web"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "productivity",
+      "sub": "web-privacy",
+      "name_en": "taken",
+      "name_zh": "taken",
+      "url": "https://sinceyouarrived.world/taken",
+      "desc_en": "See how much personal metadata your browser request leaks online.",
+      "desc_zh": "可视化查看你的浏览器请求暴露了多少个人信息。",
+      "tags": [
+        "free",
+        "web",
+        "en"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "productivity",
+      "sub": "web-privacy",
+      "name_en": "Rename.Tools",
+      "name_zh": "Rename.Tools",
+      "url": "https://rename.tools/zh/app",
+      "desc_en": "Browser-based batch file renamer with flexible rule pipelines.",
+      "desc_zh": "纯浏览器端规则化批量文件重命名工具。",
+      "tags": [
+        "free",
+        "web",
+        "local",
+        "zh"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "productivity",
+      "sub": "web-privacy",
+      "name_en": "Barcode & QR Maker",
+      "name_zh": "条形码/二维码生成",
+      "url": "https://barcode-maker.com/zh/Qrcode",
+      "desc_en": "Open-source online QR code and barcode generator.",
+      "desc_zh": "开源在线二维码与条形码生成工具。",
+      "tags": [
+        "oss",
+        "free",
+        "web",
+        "zh"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "productivity",
+      "sub": "web-privacy",
+      "name_en": "Lixian.Online",
+      "name_zh": "Lixian.Online",
+      "url": "https://lixian.online/",
+      "desc_en": "Download offline packages for VS Code extensions, Chrome extensions & Docker images.",
+      "desc_zh": "一站式获取 VS Code 插件、Chrome 扩展与 Docker 镜像离线包。",
+      "tags": [
+        "free",
+        "web"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "productivity",
+      "sub": "web-privacy",
+      "name_en": "GitHub Insights Pro",
+      "name_zh": "GitHub 数据分析",
+      "url": "https://github-insights-pro.toolsnav.top/",
+      "desc_en": "Visual analytics dashboard for GitHub repositories and user profiles.",
+      "desc_zh": "GitHub 项目与用户数据可视化分析工具。",
+      "tags": [
+        "free",
+        "web"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "productivity",
+      "sub": "web-privacy",
+      "name_en": "ASCII Control Characters",
+      "name_zh": "终端控制字符一览表",
+      "url": "https://jvns.ca/ascii",
+      "desc_en": "Interactive cheat sheet explaining all 33 ASCII terminal control characters.",
+      "desc_zh": "简洁直观的 33 个终端 ASCII 控制字符快捷键速查表。",
+      "tags": [
+        "free",
+        "web",
+        "en"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "productivity",
+      "sub": "desktop-apps",
+      "name_en": "Mole",
+      "name_zh": "Mole",
+      "url": "https://github.com/tw93/Mole",
+      "desc_en": "Open-source macOS cleaner and system optimization toolkit.",
+      "desc_zh": "开源的 macOS 系统清理与优化神器。",
+      "tags": [
+        "oss",
+        "free",
+        "desktop",
+        "cli"
+      ],
+      "featured": true
+    },
+    {
+      "cat": "productivity",
+      "sub": "desktop-apps",
+      "name_en": "CrossPaste",
+      "name_zh": "CrossPaste",
+      "url": "https://github.com/CrossPaste/crosspaste-desktop",
+      "desc_en": "Universal cross-device clipboard sync across macOS, Windows & Linux.",
+      "desc_zh": "跨设备通用剪贴板同步工具。",
+      "tags": [
+        "oss",
+        "desktop"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "productivity",
+      "sub": "desktop-apps",
+      "name_en": "MyKVM",
+      "name_zh": "MyKVM",
+      "url": "https://github.com/XxMinor/mykvm",
+      "desc_en": "Open-source software KVM sharing keyboard, mouse, and clipboard on a LAN.",
+      "desc_zh": "开源跨平台软件 KVM，局域网共享键鼠与剪贴板。",
+      "tags": [
+        "oss",
+        "desktop"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "productivity",
+      "sub": "desktop-apps",
+      "name_en": "Seelen UI",
+      "name_zh": "Seelen UI",
+      "url": "https://github.com/eythaann/Seelen-UI",
+      "desc_en": "Customizable Windows desktop shell with macOS-like bar and tiling window manager.",
+      "desc_zh": "Windows 桌面美化与平铺窗口管理工具。",
+      "tags": [
+        "oss",
+        "desktop"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "productivity",
+      "sub": "desktop-apps",
+      "name_en": "Jwno",
+      "name_zh": "Jwno",
+      "url": "https://agent-kilo.github.io/jwno/",
+      "desc_en": "Lightweight open-source tiling window manager for Windows 10/11.",
+      "desc_zh": "开源轻量 Windows 10/11 平铺窗口管理器。",
+      "tags": [
+        "oss",
+        "desktop"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "productivity",
+      "sub": "desktop-apps",
+      "name_en": "FilePilot",
+      "name_zh": "FilePilot",
+      "url": "https://filepilot.tech/#top",
+      "desc_en": "Blazing-fast alternative file explorer for Windows.",
+      "desc_zh": "极速响应的 Windows 资源管理器替代品。",
+      "tags": [
+        "desktop"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "productivity",
+      "sub": "desktop-apps",
+      "name_en": "fresh Editor",
+      "name_zh": "fresh 编辑器",
+      "url": "https://github.com/sinelaw/fresh",
+      "desc_en": "Modern terminal-based text editor.",
+      "desc_zh": "现代化的终端文本编辑器。",
+      "tags": [
+        "oss",
+        "cli"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "productivity",
+      "sub": "desktop-apps",
+      "name_en": "eyesite",
+      "name_zh": "eyesite",
+      "url": "https://github.com/akchro/eyesite",
+      "desc_en": "Control your mouse cursor using webcam eye-tracking.",
+      "desc_zh": "用摄像头捕捉目光轨迹代替鼠标操作。",
+      "tags": [
+        "oss",
+        "desktop"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "productivity",
+      "sub": "desktop-apps",
+      "name_en": "P2P Remote Desktop",
+      "name_zh": "P2P 远程桌面",
+      "url": "https://github.com/miroslavpejic85/p2p",
+      "desc_en": "Open-source zero-install P2P remote desktop for Windows.",
+      "desc_zh": "开源免安装的 Windows P2P 远程桌面工具。",
+      "tags": [
+        "oss",
+        "desktop"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "productivity",
+      "sub": "desktop-apps",
+      "name_en": "file-transfer-go",
+      "name_zh": "file-transfer-go",
+      "url": "https://github.com/MatrixSeven/file-transfer-go",
+      "desc_en": "WebRTC-based P2P encrypted file transfer tool written in Go.",
+      "desc_zh": "基于 WebRTC 的开源 P2P 文件传输工具。",
+      "tags": [
+        "oss",
+        "web"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "productivity",
+      "sub": "desktop-apps",
+      "name_en": "ntfy",
+      "name_zh": "ntfy",
+      "url": "https://github.com/binwiederhier/ntfy",
+      "desc_en": "Simple HTTP-based pub-sub notification service for phones and desktops.",
+      "desc_zh": "极简的 HTTP 消息推送工具，支持手机与桌面端。",
+      "tags": [
+        "oss",
+        "cli",
+        "desktop"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "productivity",
+      "sub": "desktop-apps",
+      "name_en": "OpenSpeedy",
+      "name_zh": "OpenSpeedy",
+      "url": "https://github.com/game1024/OpenSpeedy",
+      "desc_en": "Open-source game speed controller for Windows.",
+      "desc_zh": "开源游戏变速工具。",
+      "tags": [
+        "oss",
+        "desktop"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "dev",
+      "sub": "ui-kits",
+      "name_en": "Magic UI",
+      "name_zh": "Magic UI",
+      "url": "https://magicui.design/",
+      "desc_en": "Animated React UI component library for landing pages.",
+      "desc_zh": "带精致动效的 React UI 组件库。",
+      "tags": [
+        "oss",
+        "free",
+        "web"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "dev",
+      "sub": "ui-kits",
+      "name_en": "Pines UI",
+      "name_zh": "Pines UI",
+      "url": "https://devdojo.com/pines",
+      "desc_en": "Free Tailwind CSS & Alpine.js UI component collection.",
+      "desc_zh": "基于 Tailwind CSS 的开源 UI 组件库。",
+      "tags": [
+        "oss",
+        "free",
+        "web"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "dev",
+      "sub": "ui-kits",
+      "name_en": "animal-island-ui",
+      "name_zh": "animal-island-ui",
+      "url": "https://github.com/guokaigdg/animal-island-ui",
+      "desc_en": "Animal Crossing–inspired React UI component library.",
+      "desc_zh": "《动物森友会》风格的 React UI 组件库。",
+      "tags": [
+        "oss",
+        "free"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "dev",
+      "sub": "ui-kits",
+      "name_en": "Lynx JS",
+      "name_zh": "Lynx JS",
+      "url": "https://lynxjs.org/zh/",
+      "desc_en": "ByteDance's open-source cross-platform native UI framework.",
+      "desc_zh": "字节跳动开源的跨平台原生应用开发框架。",
+      "tags": [
+        "oss",
+        "zh"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "dev",
+      "sub": "ui-kits",
+      "name_en": "Valdi",
+      "name_zh": "Valdi",
+      "url": "https://github.com/Snapchat/Valdi",
+      "desc_en": "Snapchat's declarative UI framework compiling to native iOS, Android & macOS.",
+      "desc_zh": "Snapchat 开源 UI 框架，用类 React 语法编译为多端原生应用。",
+      "tags": [
+        "oss"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "dev",
+      "sub": "ui-kits",
+      "name_en": "Starlight",
+      "name_zh": "Starlight",
+      "url": "https://starlight.astro.build/getting-started/",
+      "desc_en": "Full-featured documentation site framework built on Astro.",
+      "desc_zh": "基于 Astro 的高性能文档站点生成框架。",
+      "tags": [
+        "oss",
+        "free"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "dev",
+      "sub": "runtimes-ides",
+      "name_en": "OpenIDEA",
+      "name_zh": "OpenIDEA",
+      "url": "https://github.com/l0ng-ai/openidea",
+      "desc_en": "Open-source desktop IDE preserving IntelliJ IDEA workflows, built with Rust + Tauri 2.",
+      "desc_zh": "用 Rust + Tauri 2 重写的开源 IDE，保留 IntelliJ IDEA 操作习惯。",
+      "tags": [
+        "oss",
+        "desktop"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "dev",
+      "sub": "runtimes-ides",
+      "name_en": "code-server",
+      "name_zh": "code-server",
+      "url": "https://github.com/coder/code-server",
+      "desc_en": "Run VS Code on any remote machine and access it in the browser.",
+      "desc_zh": "在浏览器中运行远程 VS Code 开发环境。",
+      "tags": [
+        "oss",
+        "web"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "dev",
+      "sub": "runtimes-ides",
+      "name_en": "Deno Desktop",
+      "name_zh": "Deno Desktop",
+      "url": "https://deno.com/blog/v2.9#deno-desktop",
+      "desc_en": "Package Deno web apps into native desktop binaries with a Webview UI.",
+      "desc_zh": "将 Deno Web 应用打包为自带运行时与 Webview 的桌面程序。",
+      "tags": [
+        "oss",
+        "desktop"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "dev",
+      "sub": "runtimes-ides",
+      "name_en": "Ant Runtime",
+      "name_zh": "Ant 运行时",
+      "url": "https://antjs.org/",
+      "desc_en": "Ultra-lightweight JS/TS runtime in a single ~8MB binary.",
+      "desc_zh": "体积仅 8MB 的轻量级 JS/TS 语言运行时。",
+      "tags": [
+        "oss",
+        "cli"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "dev",
+      "sub": "runtimes-ides",
+      "name_en": "Apple Container",
+      "name_zh": "Apple Container",
+      "url": "https://github.com/apple/container",
+      "desc_en": "Run Linux containers directly on macOS without Docker.",
+      "desc_zh": "Apple 开源工具，无需 Docker 在 Mac 原生运行 Linux 容器。",
+      "tags": [
+        "oss",
+        "cli"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "dev",
+      "sub": "runtimes-ides",
+      "name_en": "Lore",
+      "name_zh": "Lore",
+      "url": "https://github.com/EpicGames/lore",
+      "desc_en": "Epic Games' chunk-based version control system built for large binary files.",
+      "desc_zh": "Epic Games 开源的二进制大文件分块版本管理系统。",
+      "tags": [
+        "oss",
+        "cli"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "dev",
+      "sub": "runtimes-ides",
+      "name_en": "Polycompiler",
+      "name_zh": "Polycompiler",
+      "url": "https://github.com/EvanZhouDev/polycompiler",
+      "desc_en": "Bundle JS and Python into a single polyglot script runnable in both runtimes.",
+      "desc_zh": "将 JS 与 Python 打包为双环境都能运行的单一脚本。",
+      "tags": [
+        "oss",
+        "cli"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "dev",
+      "sub": "runtimes-ides",
+      "name_en": "JSLinux",
+      "name_zh": "JSLinux",
+      "url": "https://bellard.org/jslinux/",
+      "desc_en": "Fabrice Bellard's full Linux VM running inside your browser.",
+      "desc_zh": "在浏览器里直接运行完整的 Linux 虚拟机。",
+      "tags": [
+        "free",
+        "web",
+        "local"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "dev",
+      "sub": "devops-debug",
+      "name_en": "PageSpy",
+      "name_zh": "PageSpy",
+      "url": "https://github.com/HuolalaTech/page-spy-web/",
+      "desc_en": "Remote debugging platform for Web, mini-programs, and HarmonyOS apps.",
+      "desc_zh": "面向 Web、小程序与鸿蒙应用的远程调试平台。",
+      "tags": [
+        "oss",
+        "web"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "dev",
+      "sub": "devops-debug",
+      "name_en": "Snitch",
+      "name_zh": "Snitch",
+      "url": "https://github.com/aixisstudio/Snitch",
+      "desc_en": "Open-source real-time network traffic and connection visualizer.",
+      "desc_zh": "开源实时网络流量与程序连接可视化监控工具。",
+      "tags": [
+        "oss",
+        "desktop"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "dev",
+      "sub": "devops-debug",
+      "name_en": "ttyd",
+      "name_zh": "ttyd",
+      "url": "https://github.com/tsl0922/ttyd",
+      "desc_en": "Share your local terminal securely over the web.",
+      "desc_zh": "在浏览器中打开并分享本机终端的工具。",
+      "tags": [
+        "oss",
+        "web",
+        "cli"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "dev",
+      "sub": "devops-debug",
+      "name_en": "Anchor CLI",
+      "name_zh": "localhost HTTPS 证书",
+      "url": "https://github.com/anchordotdev/cli",
+      "desc_en": "Provision trusted HTTPS certificates for localhost development.",
+      "desc_zh": "为本地开发环境快速签发受信任的 HTTPS 证书。",
+      "tags": [
+        "oss",
+        "cli"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "dev",
+      "sub": "devops-debug",
+      "name_en": "tunnl",
+      "name_zh": "tunnl",
+      "url": "https://tunnl.gg/",
+      "desc_en": "Expose local services publicly via SSH with an automatic subdomain.",
+      "desc_zh": "通过 SSH 连接自动分配公网子域名，轻松内网穿透。",
+      "tags": [
+        "cli",
+        "web"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "dev",
+      "sub": "devops-debug",
+      "name_en": "RenderDoc",
+      "name_zh": "RenderDoc",
+      "url": "https://renderdoc.org/",
+      "desc_en": "Industry-standard free frame-capture graphics debugger.",
+      "desc_zh": "免费开源的跨平台图形渲染帧调试工具。",
+      "tags": [
+        "oss",
+        "free",
+        "desktop"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "dev",
+      "sub": "devops-debug",
+      "name_en": "Oomol Studio",
+      "name_zh": "Oomol Studio",
+      "url": "https://oomol.com/zh-CN/",
+      "desc_en": "Visual workflow studio connecting code snippets and API services.",
+      "desc_zh": "可视化连接代码片段与 API 服务的工作流工具。",
+      "tags": [
+        "desktop",
+        "zh"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "dev",
+      "sub": "devops-debug",
+      "name_en": "Cap CAPTCHA",
+      "name_zh": "Cap CAPTCHA",
+      "url": "https://github.com/tiagorangel1/cap",
+      "desc_en": "Lightweight, privacy-friendly proof-of-work CAPTCHA alternative.",
+      "desc_zh": "基于工作量证明的轻量化开源网页验证码方案。",
+      "tags": [
+        "oss",
+        "web"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "dev",
+      "sub": "devops-debug",
+      "name_en": "upyo",
+      "name_zh": "upyo",
+      "url": "https://github.com/dahlia/upyo",
+      "desc_en": "Modern, zero-dependency JavaScript/TypeScript email sending library.",
+      "desc_zh": "现代化的 JS/TS 跨运行时邮件收发库。",
+      "tags": [
+        "oss"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "dev",
+      "sub": "devops-debug",
+      "name_en": "Stock SDK",
+      "name_zh": "Stock SDK",
+      "url": "https://stock-sdk.linkdiary.cn/",
+      "desc_en": "Frontend-only JS SDK fetching real-time stock market quotes with no backend.",
+      "desc_zh": "纯前端开源股票行情 JS SDK，无需后端直连公开行情接口。",
+      "tags": [
+        "oss",
+        "web",
+        "zh"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "dev",
+      "sub": "open-scripts",
+      "name_en": "code996",
+      "name_zh": "code996",
+      "url": "https://github.com/hellodigua/code996",
+      "desc_en": "Analyze Git commit timestamps to measure repository overtime patterns.",
+      "desc_zh": "通过 Git 提交时间分布分析项目加班强度。",
+      "tags": [
+        "oss",
+        "web",
+        "cli"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "dev",
+      "sub": "open-scripts",
+      "name_en": "PageTemplatify",
+      "name_zh": "PageTemplatify",
+      "url": "https://github.com/GeekAtTeam/PageTemplatify",
+      "desc_en": "Rapid static HTML landing page generator.",
+      "desc_zh": "静态 HTML 页面快速生成工具。",
+      "tags": [
+        "oss"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "dev",
+      "sub": "open-scripts",
+      "name_en": "Sherlock",
+      "name_zh": "Sherlock",
+      "url": "https://github.com/sherlock-project/sherlock",
+      "desc_en": "Hunt down social media accounts by username across hundreds of networks.",
+      "desc_zh": "通过用户名快速检索全网社交媒体账号的开源 CLI 工具。",
+      "tags": [
+        "oss",
+        "cli"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "dev",
+      "sub": "open-scripts",
+      "name_en": "Ticket Purchase Script",
+      "name_zh": "大麦抢票脚本",
+      "url": "https://github.com/WECENG/ticket-purchase",
+      "desc_en": "Automated ticket-booking script for Damai.",
+      "desc_zh": "大麦网自动化购票辅助脚本。",
+      "tags": [
+        "oss",
+        "cli",
+        "zh"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "design-3d",
+      "sub": "design-creative",
+      "name_en": "Penpot",
+      "name_zh": "Penpot",
+      "url": "https://github.com/penpot/penpot",
+      "desc_en": "Open-source design and prototyping platform — a true Figma alternative.",
+      "desc_zh": "开源设计与原型平台，可替代 Figma 并导出标准 CSS/HTML。",
+      "tags": [
+        "oss",
+        "free",
+        "web"
+      ],
+      "featured": true
+    },
+    {
+      "cat": "design-3d",
+      "sub": "design-creative",
+      "name_en": "Affinity",
+      "name_zh": "Affinity",
+      "url": "https://www.affinity.studio/",
+      "desc_en": "Professional photo, vector, and layout suite — now free under Canva.",
+      "desc_zh": "专业设计套件（Photoshop 替代品），Canva 收购后免费。",
+      "tags": [
+        "free",
+        "desktop"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "design-3d",
+      "sub": "design-creative",
+      "name_en": "Pikimov",
+      "name_zh": "Pikimov",
+      "url": "https://pikimov.com/",
+      "desc_en": "Free web-based 2D/3D motion design editor inspired by After Effects.",
+      "desc_zh": "免费在线 2D/3D 动画与视频合成工具（网页版 AE 替代）。",
+      "tags": [
+        "free",
+        "web",
+        "local"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "design-3d",
+      "sub": "design-creative",
+      "name_en": "Hyvector",
+      "name_zh": "Hyvector 在线 SVG 编辑",
+      "url": "https://www.hyvector.com/",
+      "desc_en": "Clean browser-based SVG vector graphics editor.",
+      "desc_zh": "功能精致的在线 SVG 矢量图编辑器。",
+      "tags": [
+        "free",
+        "web"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "design-3d",
+      "sub": "design-creative",
+      "name_en": "Graphite Editor",
+      "name_zh": "Graphite Editor",
+      "url": "https://editor.graphite.rs/",
+      "desc_en": "Procedural open-source 2D vector and raster editor running in the browser.",
+      "desc_zh": "基于节点的开源浏览器端矢量与图像处理编辑器。",
+      "tags": [
+        "oss",
+        "free",
+        "web"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "design-3d",
+      "sub": "design-creative",
+      "name_en": "Reze Studio",
+      "name_zh": "Reze Studio",
+      "url": "https://github.com/AmyangXYZ/reze-studio",
+      "desc_en": "Open-source web animation easing and curve editor.",
+      "desc_zh": "开源的动画缓动曲线可视化编辑网站。",
+      "tags": [
+        "oss",
+        "web"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "design-3d",
+      "sub": "design-creative",
+      "name_en": "StoryMotion",
+      "name_zh": "StoryMotion",
+      "url": "https://storymotion.video/",
+      "desc_en": "Create Excalidraw-style hand-drawn explainer animations.",
+      "desc_zh": "轻松制作 Excalidraw 手绘风格讲解动画。",
+      "tags": [
+        "web"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "design-3d",
+      "sub": "design-creative",
+      "name_en": "PostSpark",
+      "name_zh": "PostSpark",
+      "url": "https://postspark.app/screenshot",
+      "desc_en": "Turn raw screenshots into polished social-ready mockups.",
+      "desc_zh": "一键美化截图并生成精致分享图。",
+      "tags": [
+        "web"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "design-3d",
+      "sub": "design-creative",
+      "name_en": "Moocup Gradient",
+      "name_zh": "图片背景渐变",
+      "url": "https://moocup.jaydip.me/",
+      "desc_en": "Add clean gradient frames and backgrounds to any screenshot.",
+      "desc_zh": "快速为图片与截图添加渐变背景。",
+      "tags": [
+        "free",
+        "web"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "design-3d",
+      "sub": "design-creative",
+      "name_en": "QuoteMaker",
+      "name_zh": "QuoteMaker",
+      "url": "https://quotemaker.cc/",
+      "desc_en": "Stitch movie/video subtitles into clean vertical quote cards.",
+      "desc_zh": "便捷的电影台词拼字幕长图工具。",
+      "tags": [
+        "free",
+        "web"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "design-3d",
+      "sub": "design-creative",
+      "name_en": "Color4BG",
+      "name_zh": "Color4BG",
+      "url": "https://www.color4bg.com/zh-hans/",
+      "desc_en": "Generate abstract, artistic gradient and WebGL backgrounds.",
+      "desc_zh": "抽象艺术风彩色动态与静态背景生成器。",
+      "tags": [
+        "free",
+        "web",
+        "zh"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "design-3d",
+      "sub": "design-creative",
+      "name_en": "BlankImage",
+      "name_zh": "BlankImage",
+      "url": "https://blankimage.net/zh",
+      "desc_en": "Generate blank, transparent, gradient, or grid placeholder images instantly.",
+      "desc_zh": "快速生成透明、纯色、渐变或网格占位图片。",
+      "tags": [
+        "free",
+        "web",
+        "zh"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "design-3d",
+      "sub": "design-creative",
+      "name_en": "ImgToPixel",
+      "name_zh": "ImgToPixel",
+      "url": "https://imgtopixel.art/",
+      "desc_en": "One-click photo to pixel art converter.",
+      "desc_zh": "一键将图片转换为像素画风格。",
+      "tags": [
+        "free",
+        "web"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "design-3d",
+      "sub": "design-creative",
+      "name_en": "404s.design",
+      "name_zh": "404 页面设计灵感",
+      "url": "https://www.404s.design/",
+      "desc_en": "Curated gallery of creative 404 error page designs.",
+      "desc_zh": "世界各地富有创意的 404 页面设计灵感库。",
+      "tags": [
+        "free",
+        "web"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "design-3d",
+      "sub": "design-creative",
+      "name_en": "Thiings 3D Icons",
+      "name_zh": "3D 图标搜索",
+      "url": "https://www.thiings.co/things",
+      "desc_en": "Search and download nearly 3,000 crisp 3D object icons.",
+      "desc_zh": "搜索与下载近 3,000 个高质量 3D 图标素材。",
+      "tags": [
+        "free",
+        "web"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "design-3d",
+      "sub": "design-creative",
+      "name_en": "APPLORE",
+      "name_zh": "APPLORE",
+      "url": "https://applore.app/zh",
+      "desc_en": "Browsable, searchable archive of 18,000+ mobile app icons.",
+      "desc_zh": "收录 18,000+ App 图标，支持分类浏览与搜索。",
+      "tags": [
+        "free",
+        "web",
+        "zh"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "design-3d",
+      "sub": "design-creative",
+      "name_en": "node-retricon",
+      "name_zh": "V 站风格头像",
+      "url": "https://github.com/sehrgut/node-retricon",
+      "desc_en": "Open-source retro geometric identicon avatar generator.",
+      "desc_zh": "复古像素/V2EX 风格头像生成库。",
+      "tags": [
+        "oss"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "design-3d",
+      "sub": "design-creative",
+      "name_en": "Pinterest",
+      "name_zh": "Pinterest",
+      "url": "https://www.pinterest.com/",
+      "desc_en": "Visual discovery engine for design, avatars, and creative inspiration.",
+      "desc_zh": "设计灵感、头像与封面画素材社区。",
+      "tags": [
+        "web"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "design-3d",
+      "sub": "web-3d",
+      "name_en": "Chili3D",
+      "name_zh": "Chili3D",
+      "url": "https://chili3d.com/",
+      "desc_en": "Open-source parametric 3D CAD editor running natively in the browser.",
+      "desc_zh": "基于浏览器的开源 3D CAD 建模软件。",
+      "tags": [
+        "oss",
+        "free",
+        "web",
+        "local"
+      ],
+      "featured": true
+    },
+    {
+      "cat": "design-3d",
+      "sub": "web-3d",
+      "name_en": "Babylon.js",
+      "name_zh": "Babylon.js",
+      "url": "https://www.babylonjs.com/",
+      "desc_en": "Powerful open-source real-time 3D web engine.",
+      "desc_zh": "功能强大的开源 Web 3D 渲染引擎。",
+      "tags": [
+        "oss",
+        "free",
+        "web"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "design-3d",
+      "sub": "web-3d",
+      "name_en": "Lume",
+      "name_zh": "Lume",
+      "url": "https://docs.lume.io/",
+      "desc_en": "HTML-element-based toolkit for building 3D web scenes.",
+      "desc_zh": "基于 HTML 标签构建 3D 场景的 Web 库。",
+      "tags": [
+        "oss",
+        "web"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "design-3d",
+      "sub": "web-3d",
+      "name_en": "SVG to 3D",
+      "name_zh": "SVG 转 3D",
+      "url": "https://www.svgto3d.com/zh/app",
+      "desc_en": "Convert flat 2D SVG vectors into extruded 3D models for free.",
+      "desc_zh": "将平面 SVG 矢量图免费转换为 3D 模型。",
+      "tags": [
+        "free",
+        "web",
+        "zh"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "design-3d",
+      "sub": "web-3d",
+      "name_en": "Normal Map Online",
+      "name_zh": "在线法线贴图制作",
+      "url": "https://nmap.bimant.com/",
+      "desc_en": "Generate 3D normal, displacement, and AO maps directly in the browser.",
+      "desc_zh": "在线一键生成 3D 法线贴图等材质贴图。",
+      "tags": [
+        "free",
+        "web"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "design-3d",
+      "sub": "web-3d",
+      "name_en": "GitHub 3D Topic",
+      "name_zh": "Web 3D 库合集",
+      "url": "https://github.com/topics/3d",
+      "desc_en": "Explore trending open-source 3D engines and libraries on GitHub.",
+      "desc_zh": "GitHub 上热门的 3D 开源项目聚合页。",
+      "tags": [
+        "oss",
+        "web"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "design-3d",
+      "sub": "audio-noise",
+      "name_en": "SoundBox",
+      "name_zh": "SoundBox",
+      "url": "https://soundbox.fun/",
+      "desc_en": "Mix customizable nature ambience and white noise soundscapes.",
+      "desc_zh": "自由组合的自然环境音效与白噪音平台。",
+      "tags": [
+        "free",
+        "web"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "design-3d",
+      "sub": "audio-noise",
+      "name_en": "TikTok Sound Effects",
+      "name_zh": "TikTok 音效生成",
+      "url": "https://tiktokvoice.net/en/sounds-effect",
+      "desc_en": "Generate free rain, wind, and ambient sound effects online.",
+      "desc_zh": "免费生成雨声、风声等常用环境音效。",
+      "tags": [
+        "free",
+        "web"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "design-3d",
+      "sub": "audio-noise",
+      "name_en": "DataCenter.fm",
+      "name_zh": "DataCenter.fm",
+      "url": "https://datacenter.fm/",
+      "desc_en": "Ambient focus sound generator simulating a humming server room.",
+      "desc_zh": "模拟机房运行声的极客向背景白噪音生成器。",
+      "tags": [
+        "free",
+        "web"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "learning",
+      "sub": "math-science",
+      "name_en": "Hello Algo",
+      "name_zh": "Hello 算法",
+      "url": "https://www.hello-algo.com/",
+      "desc_en": "Open-source animated, interactive data structures and algorithms textbook.",
+      "desc_zh": "动画图解、可一键运行的数据结构与算法开源教程。",
+      "tags": [
+        "oss",
+        "free",
+        "web",
+        "zh"
+      ],
+      "featured": true
+    },
+    {
+      "cat": "learning",
+      "sub": "math-science",
+      "name_en": "Immersive Math",
+      "name_zh": "Immersive Math",
+      "url": "https://immersivemath.com/ila/index.html",
+      "desc_en": "Interactive linear algebra book with live manipulable figures.",
+      "desc_zh": "带可交互图解的沉浸式线性代数英文教材。",
+      "tags": [
+        "free",
+        "web",
+        "en"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "learning",
+      "sub": "math-science",
+      "name_en": "Linear Algebra Done Right",
+      "name_zh": "线性代数应该这样学",
+      "url": "https://linear.axler.net/",
+      "desc_en": "Free official online edition of Sheldon Axler's classic linear algebra textbook.",
+      "desc_zh": "经典教材《Linear Algebra Done Right》官方免费电子版（英文）。",
+      "tags": [
+        "free",
+        "web",
+        "en"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "learning",
+      "sub": "math-science",
+      "name_en": "MIT MathNet",
+      "name_zh": "MIT MathNet",
+      "url": "https://mathnet.mit.edu/",
+      "desc_en": "MIT-maintained archive of 30,000+ math problems and solutions.",
+      "desc_zh": "MIT 维护的数学题库，收录超过 3 万道数学题目。",
+      "tags": [
+        "free",
+        "web",
+        "en"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "learning",
+      "sub": "math-science",
+      "name_en": "Calculus Made Easy (ZH)",
+      "name_zh": "微积分其实很容易",
+      "url": "https://github.com/KeyAI/calculusmadeeasy-zh",
+      "desc_en": "Community Chinese translation of the classic Calculus Made Easy primer.",
+      "desc_zh": "经典入门教材《Calculus Made Easy》非官方中文版。",
+      "tags": [
+        "oss",
+        "free",
+        "zh"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "learning",
+      "sub": "math-science",
+      "name_en": "What Is Linear Algebra",
+      "name_zh": "线性代数是什么",
+      "url": "https://www.zhihu.com/question/489470968/answer/3117627141",
+      "desc_en": "Intuitive Chinese beginner explanation of linear algebra concepts.",
+      "desc_zh": "通俗直观的线性代数入门解读。",
+      "tags": [
+        "free",
+        "zh"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "learning",
+      "sub": "math-science",
+      "name_en": "Visualized Probability",
+      "name_zh": "概率论可视化",
+      "url": "https://probability.visualized.fun/",
+      "desc_en": "Interactive visual guide to probability theory concepts.",
+      "desc_zh": "交互式概率论可视化教学网站。",
+      "tags": [
+        "free",
+        "web",
+        "zh"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "learning",
+      "sub": "math-science",
+      "name_en": "Feynman Lectures on Physics",
+      "name_zh": "费曼物理学讲义",
+      "url": "https://www.feynmanlectures.caltech.edu/",
+      "desc_en": "Complete official online edition of the iconic Feynman Lectures.",
+      "desc_zh": "加州理工学院官方免费在线版《费曼物理学讲义》。",
+      "tags": [
+        "free",
+        "web",
+        "en"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "learning",
+      "sub": "math-science",
+      "name_en": "Force-Directed Graph Paper",
+      "name_zh": "引力布局算法论文",
+      "url": "https://cs.brown.edu/people/rtamassi/gdhandbook/chapters/force-directed.pdf",
+      "desc_en": "Classic survey paper on force-directed graph drawing algorithms.",
+      "desc_zh": "Force-Directed 引力布局算法经典综述论文（PDF）。",
+      "tags": [
+        "free",
+        "en"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "learning",
+      "sub": "math-science",
+      "name_en": "Force-Directed Demo",
+      "name_zh": "可交互引力布局 Demo",
+      "url": "https://editor.p5js.org/JeromePaddick/sketches/bjA_UOPip",
+      "desc_en": "Interactive p5.js sketch demonstrating force-directed layout physics.",
+      "desc_zh": "基于 p5.js 的可交互引力布局演示。",
+      "tags": [
+        "free",
+        "web"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "learning",
+      "sub": "math-science",
+      "name_en": "Sweep and Prune Notes",
+      "name_zh": "游戏碰撞检测算法",
+      "url": "https://leanrada.com/notes/sweep-and-prune/",
+      "desc_en": "Visual essay explaining the Sweep and Prune collision detection algorithm.",
+      "desc_zh": "图解游戏开发常用的 Sweep and Prune 碰撞检测算法。",
+      "tags": [
+        "free",
+        "web",
+        "en"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "learning",
+      "sub": "math-science",
+      "name_en": "LabPlot",
+      "name_zh": "LabPlot",
+      "url": "https://labplot.org/",
+      "desc_en": "Free open-source desktop software for scientific data visualization and analysis.",
+      "desc_zh": "免费开源的科学数据分析与可视化桌面软件。",
+      "tags": [
+        "oss",
+        "free",
+        "desktop"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "learning",
+      "sub": "books-courses",
+      "name_en": "free-programming-books",
+      "name_zh": "free-programming-books",
+      "url": "https://github.com/EbookFoundation/free-programming-books",
+      "desc_en": "Massive community list of freely available programming books.",
+      "desc_zh": "全球知名的免费编程电子书与手册大全。",
+      "tags": [
+        "oss",
+        "free",
+        "en"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "learning",
+      "sub": "books-courses",
+      "name_en": "free-programming-books (ZH)",
+      "name_zh": "中文编程学习资源",
+      "url": "https://github.com/EbookFoundation/free-programming-books/blob/main/books/free-programming-books-zh.md",
+      "desc_en": "Curated Chinese section of free programming books and courses.",
+      "desc_zh": "免费中文编程电子书与学习资料列表。",
+      "tags": [
+        "oss",
+        "free",
+        "zh"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "learning",
+      "sub": "books-courses",
+      "name_en": "Build Redis from Scratch",
+      "name_zh": "从零开始构建 Redis",
+      "url": "https://shipthatcode.com/courses/build-redis",
+      "desc_en": "Hands-on course guiding you to build a working Redis clone from scratch.",
+      "desc_zh": "动手从零实现完整 Redis 克隆，深入理解数据库内部原理。",
+      "tags": [
+        "web",
+        "en"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "learning",
+      "sub": "books-courses",
+      "name_en": "Battle-Tested Patterns",
+      "name_zh": "生产验证的编程模式",
+      "url": "https://totoro-jam.github.io/battle-tested-patterns/zh/guide/learning-paths.html",
+      "desc_en": "Guide to 46 production-proven programming patterns with real code examples.",
+      "desc_zh": "介绍 46 种常用编程模式并附真实项目代码实例。",
+      "tags": [
+        "oss",
+        "free",
+        "zh"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "learning",
+      "sub": "books-courses",
+      "name_en": "Modern C++ Programming",
+      "name_zh": "现代 C++ 编程",
+      "url": "https://github.com/federico-busato/Modern-CPP-Programming",
+      "desc_en": "Comprehensive slide-based open-source course on modern C++.",
+      "desc_zh": "详尽的幻灯片式开源现代 C++ 进阶教程。",
+      "tags": [
+        "oss",
+        "free",
+        "en"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "learning",
+      "sub": "books-courses",
+      "name_en": "Rust Quick Tutorial",
+      "name_zh": "Rust 快速入门",
+      "url": "https://github.com/InkSha/rust-tutorial",
+      "desc_en": "Concise Chinese quick-start tutorial for learning Rust.",
+      "desc_zh": "简洁易懂的 Rust 语言中文快速入门教程。",
+      "tags": [
+        "oss",
+        "free",
+        "zh"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "learning",
+      "sub": "books-courses",
+      "name_en": "Algorithms with TypeScript",
+      "name_zh": "Algorithms with TypeScript",
+      "url": "https://amoilanen.github.io/Algorithms-with-Typescript/preface.html",
+      "desc_en": "Free online book teaching data structures and algorithms with TypeScript.",
+      "desc_zh": "使用 TypeScript 讲解数据结构与算法的免费英文电子书。",
+      "tags": [
+        "oss",
+        "free",
+        "en"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "learning",
+      "sub": "books-courses",
+      "name_en": "The Concise TypeScript Book",
+      "name_zh": "TypeScript 简洁之书",
+      "url": "https://gibbok.github.io/typescript-book/zh-cn/book/the-concise-typescript-book/",
+      "desc_en": "Free open-source TypeScript handbook (Chinese edition).",
+      "desc_zh": "开源 TypeScript 进阶手册中文版。",
+      "tags": [
+        "oss",
+        "free",
+        "zh"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "learning",
+      "sub": "books-courses",
+      "name_en": "TypeRoom",
+      "name_zh": "TypeScript 题库",
+      "url": "https://typeroom.cn/problems/all",
+      "desc_en": "Web-based Type Challenges playground for practicing TypeScript types.",
+      "desc_zh": "在线版 Type Challenges 类型体操练习题库。",
+      "tags": [
+        "free",
+        "web",
+        "zh"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "learning",
+      "sub": "books-courses",
+      "name_en": "LangShift",
+      "name_zh": "LangShift",
+      "url": "https://langshift.dev/#learning-path",
+      "desc_en": "Learn a new programming language by comparing it to one you already know.",
+      "desc_zh": "通过语言对比快速上手新编程语言的交互学习站。",
+      "tags": [
+        "oss",
+        "free",
+        "web"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "learning",
+      "sub": "books-courses",
+      "name_en": "AdaCpp",
+      "name_zh": "adacpp",
+      "url": "https://www.adacpp.com/zh/landing",
+      "desc_en": "Online C++ learning sandbox with built-in AI code explanations.",
+      "desc_zh": "内置 AI 代码解释功能的在线 C++ 学习环境。",
+      "tags": [
+        "web",
+        "zh"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "learning",
+      "sub": "books-courses",
+      "name_en": "SQL Tutorial",
+      "name_zh": "SQL 教程",
+      "url": "https://gvwilson.github.io/sql-tutorial/",
+      "desc_en": "Beginner-friendly interactive SQL tutorial.",
+      "desc_zh": "适合初学者的开源 SQL 入门教程。",
+      "tags": [
+        "oss",
+        "free",
+        "en"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "learning",
+      "sub": "books-courses",
+      "name_en": "ML Primer for Engineers",
+      "name_zh": "工程师机器学习入门",
+      "url": "https://github.com/dreddnafious/thereisnospoon/blob/main/ml-primer.md",
+      "desc_en": "Concise, jargon-light machine learning primer written for software engineers.",
+      "desc_zh": "面向软件工程师的机器学习核心概念入门指南。",
+      "tags": [
+        "oss",
+        "free",
+        "en"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "learning",
+      "sub": "books-courses",
+      "name_en": "Python Spider Tutorial",
+      "name_zh": "Python 爬虫教程",
+      "url": "https://github.com/wistbean/learn_python3_spider",
+      "desc_en": "Step-by-step Python web scraping tutorial from basics to advanced.",
+      "desc_zh": "从入门到进阶的 Python 爬虫实战教程。",
+      "tags": [
+        "oss",
+        "free",
+        "zh"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "learning",
+      "sub": "books-courses",
+      "name_en": "Cure Dolly Japanese",
+      "name_zh": "Cure Dolly 日语教程",
+      "url": "https://kellenok.github.io/cure-script/",
+      "desc_en": "Transcript archive of Cure Dolly's popular structural Japanese lessons.",
+      "desc_zh": "知名日语语法课程 Cure Dolly 的文字整理版（英文）。",
+      "tags": [
+        "free",
+        "web",
+        "en"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "learning",
+      "sub": "books-courses",
+      "name_en": "Gaokao Past Papers",
+      "name_zh": "高考真题大全",
+      "url": "https://t.urongda.com/",
+      "desc_en": "Archive of past Gaokao exam papers across Chinese provinces.",
+      "desc_zh": "收集各省历年高考真题试卷的查询站。",
+      "tags": [
+        "free",
+        "web",
+        "zh"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "learning",
+      "sub": "blogs-docs",
+      "name_en": "Ruan Yifeng's Blog",
+      "name_zh": "阮一峰的网络日志",
+      "url": "https://www.ruanyifeng.com/blog/",
+      "desc_en": "Influential Chinese tech blog and weekly developer newsletter.",
+      "desc_zh": "知名中文技术博客与《科技爱好者周刊》。",
+      "tags": [
+        "free",
+        "zh"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "learning",
+      "sub": "blogs-docs",
+      "name_en": "Xiaolin Coding",
+      "name_zh": "小林 Coding",
+      "url": "https://xiaolincoding.com/",
+      "desc_en": "Illustrated guides to networking, OS, computer architecture, and databases.",
+      "desc_zh": "图解计算机网络、操作系统、组成原理与数据库经典教程。",
+      "tags": [
+        "free",
+        "zh"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "learning",
+      "sub": "blogs-docs",
+      "name_en": "TheByte",
+      "name_zh": "深入高可用系统原理",
+      "url": "https://www.thebyte.com.cn/",
+      "desc_en": "Deep-dive articles on designing reliable, high-availability distributed systems.",
+      "desc_zh": "系统讲解高可用架构设计原理与工程实践。",
+      "tags": [
+        "free",
+        "zh"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "learning",
+      "sub": "blogs-docs",
+      "name_en": "Cloudflare Blog (ZH)",
+      "name_zh": "Cloudflare 技术博客",
+      "url": "https://blog.cloudflare.com/zh-cn/",
+      "desc_en": "Real-world outage postmortems, security, and internet engineering analyses.",
+      "desc_zh": "故障排查复盘、网络安全与底层技术深度分析。",
+      "tags": [
+        "free",
+        "zh"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "learning",
+      "sub": "blogs-docs",
+      "name_en": "System Design Interview",
+      "name_zh": "系统设计面试指南",
+      "url": "https://learning-guide.gitbook.io/system-design-interview",
+      "desc_en": "Structured Chinese study notes for system design interviews.",
+      "desc_zh": "系统设计面试核心知识与案例学习指南。",
+      "tags": [
+        "free",
+        "zh"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "learning",
+      "sub": "blogs-docs",
+      "name_en": "Software Engineering Interviews",
+      "name_zh": "软件工程面试指南",
+      "url": "https://github.com/kdn251/interviews/blob/master/README-zh-cn.md",
+      "desc_en": "Comprehensive personal roadmap for software engineering technical interviews.",
+      "desc_zh": "经典的软件工程技术面试刷题与知识清单（中文）。",
+      "tags": [
+        "oss",
+        "free",
+        "zh"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "learning",
+      "sub": "blogs-docs",
+      "name_en": "Laws of Software Engineering",
+      "name_zh": "软件工程定律",
+      "url": "https://lawsofsoftwareengineering.com/",
+      "desc_en": "Curated reference of classic laws and principles in software engineering.",
+      "desc_zh": "收集与解读软件工程领域经典定律的网站。",
+      "tags": [
+        "free",
+        "web",
+        "en"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "learning",
+      "sub": "blogs-docs",
+      "name_en": "HTTP Status Codes",
+      "name_zh": "HTTP 状态码详解",
+      "url": "https://evertpot.com/http/",
+      "desc_en": "Clear, practical reference covering every HTTP status code.",
+      "desc_zh": "清晰实用的每个 HTTP 状态码详解手册。",
+      "tags": [
+        "free",
+        "web",
+        "en"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "learning",
+      "sub": "blogs-docs",
+      "name_en": "Optimizing JavaScript",
+      "name_zh": "JS 性能优化实践",
+      "url": "https://romgrk.com/posts/optimizing-javascript#0-avoid-work",
+      "desc_en": "Hands-on article on practical JavaScript performance optimization techniques.",
+      "desc_zh": "JavaScript 性能优化实战与避坑指南。",
+      "tags": [
+        "free",
+        "en"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "learning",
+      "sub": "blogs-docs",
+      "name_en": "Virtual DOM in 200 Lines",
+      "name_zh": "200 行实现虚拟 DOM",
+      "url": "https://lazamar.github.io/virtual-dom/",
+      "desc_en": "Learn how Virtual DOM works by building one from scratch in 200 lines.",
+      "desc_zh": "用 200 行代码从零手写理解虚拟 DOM 原理。",
+      "tags": [
+        "free",
+        "en"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "learning",
+      "sub": "blogs-docs",
+      "name_en": "Canvas Compress",
+      "name_zh": "Canvas 图片数据压缩",
+      "url": "https://jstrieb.github.io/posts/canvas-compress/",
+      "desc_en": "Clever post showing how to compress arbitrary data into images via Canvas.",
+      "desc_zh": "介绍如何在前端通过 Canvas 将数据压缩进一张图片。",
+      "tags": [
+        "free",
+        "en"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "learning",
+      "sub": "blogs-docs",
+      "name_en": "Server Setup Basics",
+      "name_zh": "服务器搭建指南",
+      "url": "https://becomesovran.com/blog/server-setup-basics.html",
+      "desc_en": "Concise guide covering essential security and setup for public Linux servers.",
+      "desc_zh": "公开访问 Linux 服务器的基础安全与部署配置指南。",
+      "tags": [
+        "free",
+        "en"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "learning",
+      "sub": "blogs-docs",
+      "name_en": "Proxmox Home Lab Ideas",
+      "name_zh": "Proxmox 家庭实验室",
+      "url": "https://www.xda-developers.com/projects-i-host-on-my-proxmox-home-lab/",
+      "desc_en": "10 practical self-hosted projects to run on a Proxmox home lab.",
+      "desc_zh": "10 个适合部署在 Proxmox 家庭实验室的实用项目。",
+      "tags": [
+        "free",
+        "en"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "learning",
+      "sub": "blogs-docs",
+      "name_en": "Frontend Study Notes",
+      "name_zh": "前端系统学习文档",
+      "url": "https://www.yuque.com/moyanfs/js/sty6vf",
+      "desc_en": "Structured Chinese frontend study notes hosted on Yuque.",
+      "desc_zh": "语雀上的前端系统学习笔记文档。",
+      "tags": [
+        "free",
+        "zh"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "learning",
+      "sub": "blogs-docs",
+      "name_en": "Frontend Interview Journey",
+      "name_zh": "前端面试心路历程",
+      "url": "https://juejin.cn/post/6844904113302568973",
+      "desc_en": "Popular Juejin post sharing two years of frontend interview experience.",
+      "desc_zh": "掘金高赞 2 年前端面试经验复盘。",
+      "tags": [
+        "free",
+        "zh"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "learning",
+      "sub": "blogs-docs",
+      "name_en": "Daily Tech Blog",
+      "name_zh": "每日技术博客",
+      "url": "https://daily-blog.chlinlearn.top/blogs/1",
+      "desc_en": "Bite-sized daily technical articles and notes.",
+      "desc_zh": "每日更新的技术学习文章与笔记。",
+      "tags": [
+        "free",
+        "zh"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "learning",
+      "sub": "blogs-docs",
+      "name_en": "TensorRT Guide",
+      "name_zh": "TensorRT 入门指南",
+      "url": "https://blog.csdn.net/weixin_45277161/article/details/136566919",
+      "desc_en": "Introductory Chinese walkthrough on using NVIDIA TensorRT.",
+      "desc_zh": "NVIDIA TensorRT 推理加速使用指南。",
+      "tags": [
+        "free",
+        "zh"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "learning",
+      "sub": "blogs-docs",
+      "name_en": "13 Rich Text Editors",
+      "name_zh": "富文本编辑器推荐",
+      "url": "https://segmentfault.com/a/1190000043693122",
+      "desc_en": "Comparison of 13 notable web rich-text editors.",
+      "desc_zh": "13 款值得尝试的网页富文本编辑器盘点。",
+      "tags": [
+        "free",
+        "zh"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "learning",
+      "sub": "blogs-docs",
+      "name_en": "Zip Bomb Deep Dive",
+      "name_zh": "Zip 炸弹技术解析",
+      "url": "https://www.bamsoftware.com/hacks/zipbomb/",
+      "desc_en": "Fascinating technical write-up on constructing non-recursive Zip bombs.",
+      "desc_zh": "深入解析 Zip 炸弹构造原理的技术文章。",
+      "tags": [
+        "free",
+        "en"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "data-indie",
+      "sub": "data-maps",
+      "name_en": "World Monitor",
+      "name_zh": "World Monitor",
+      "url": "https://www.worldmonitor.app/",
+      "desc_en": "Real-time global situation dashboard aggregating live news and feeds on one screen.",
+      "desc_zh": "将全球多源动态与实时资讯聚合于一屏的世界局势看板。",
+      "tags": [
+        "free",
+        "web"
+      ],
+      "featured": true
+    },
+    {
+      "cat": "data-indie",
+      "sub": "data-maps",
+      "name_en": "Google Data Commons",
+      "name_zh": "Google Data Commons",
+      "url": "https://datacommons.org/",
+      "desc_en": "Open knowledge graph uniting public statistical datasets worldwide.",
+      "desc_zh": "Google 公开统计数据与知识图谱查询平台。",
+      "tags": [
+        "free",
+        "web",
+        "en"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "data-indie",
+      "sub": "data-maps",
+      "name_en": "Zoom Earth Temperature",
+      "name_zh": "全球实时温度地图",
+      "url": "https://zoom.earth/maps/temperature/#view=30.674215,104.042667,10z/model=icon",
+      "desc_en": "Live interactive global weather and temperature map.",
+      "desc_zh": "全球实时气温与气象互动地图。",
+      "tags": [
+        "free",
+        "web"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "data-indie",
+      "sub": "data-maps",
+      "name_en": "River Runner Global",
+      "name_zh": "River Runner",
+      "url": "https://river-runner-global.samlearner.com/",
+      "desc_en": "Click anywhere on Earth to trace where a raindrop flows to the ocean.",
+      "desc_zh": "可视化追踪全球任意地点一滴雨水的河流汇流路径。",
+      "tags": [
+        "free",
+        "web",
+        "en"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "data-indie",
+      "sub": "data-maps",
+      "name_en": "Historical Temperature",
+      "name_zh": "历史气温数据",
+      "url": "https://historicaltemperature.org/",
+      "desc_en": "Explore historical temperature records and climate trends over time.",
+      "desc_zh": "全球历史气温记录与气候变化数据查询。",
+      "tags": [
+        "free",
+        "web"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "data-indie",
+      "sub": "data-maps",
+      "name_en": "MetroLineHub",
+      "name_zh": "全球地铁查询",
+      "url": "https://www.metrolinehub.com/zh",
+      "desc_en": "Interactive metro and subway route maps for cities worldwide.",
+      "desc_zh": "全球各大城市地铁线路互动查询工具。",
+      "tags": [
+        "free",
+        "web",
+        "zh"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "data-indie",
+      "sub": "indie-dev",
+      "name_en": "IndieTools",
+      "name_zh": "IndieTools",
+      "url": "https://www.indietools.work/",
+      "desc_en": "Curated tech stack and SaaS toolkit for indie hackers launching globally.",
+      "desc_zh": "独立开发者出海技术栈与常用工具集合。",
+      "tags": [
+        "free",
+        "web",
+        "zh"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "data-indie",
+      "sub": "indie-dev",
+      "name_en": "PingMe",
+      "name_zh": "PingMe",
+      "url": "https://pingme.tel/",
+      "desc_en": "Virtual phone numbers for SMS verification and international calls.",
+      "desc_zh": "海外虚拟号码短信验证码接收服务。",
+      "tags": [
+        "web"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "data-indie",
+      "sub": "indie-dev",
+      "name_en": "SMS-MAN",
+      "name_zh": "SMS-MAN",
+      "url": "https://sms-man.com/",
+      "desc_en": "Temporary virtual phone numbers supporting SMS verification across countries.",
+      "desc_zh": "多国临时虚拟手机号短信验证码接收平台。",
+      "tags": [
+        "web"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "fun",
+      "sub": "interactive-games",
+      "name_en": "The Size of Life",
+      "name_zh": "生命的大小",
+      "url": "https://neal.fun/size-of-life/",
+      "desc_en": "Interactive visual journey comparing the scale of living organisms.",
+      "desc_zh": "Neal.fun 出品的交互式生物尺度大小对比体验。",
+      "tags": [
+        "free",
+        "web",
+        "en"
+      ],
+      "featured": true
+    },
+    {
+      "cat": "fun",
+      "sub": "interactive-games",
+      "name_en": "Solar System Live",
+      "name_zh": "遨游太阳系",
+      "url": "https://sw.icodestar.net/",
+      "desc_en": "Real-time 1:1 browser solar system built on NASA JPL ephemeris data.",
+      "desc_zh": "基于 NASA JPL 星历的浏览器端 1:1 实时太阳系探索应用。",
+      "tags": [
+        "free",
+        "web"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "fun",
+      "sub": "interactive-games",
+      "name_en": "Insect World 3D",
+      "name_zh": "昆虫世界 3D",
+      "url": "https://github.com/xr843/insect-world",
+      "desc_en": "Interactive 3D atlas of 60 insects with anatomy annotations and ecology notes.",
+      "desc_zh": "可旋转缩放的 60 种昆虫 3D 图鉴，含构造标注与科普介绍。",
+      "tags": [
+        "oss",
+        "free",
+        "web",
+        "zh"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "fun",
+      "sub": "interactive-games",
+      "name_en": "Gravity",
+      "name_zh": "引力（Gravity）",
+      "url": "https://github.com/qunabu/Gravity",
+      "desc_en": "Interactive multimedia web experience explaining universal gravitation.",
+      "desc_zh": "介绍万有引力原理的多媒体互动网页教程。",
+      "tags": [
+        "oss",
+        "free",
+        "web"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "fun",
+      "sub": "interactive-games",
+      "name_en": "midipiano.app",
+      "name_zh": "midipiano.app",
+      "url": "https://midipiano.app/zh/",
+      "desc_en": "Free web piano practice app with live MIDI keyboard feedback.",
+      "desc_zh": "连接 MIDI 键盘即可在浏览器实时练习弹钢琴。",
+      "tags": [
+        "free",
+        "web",
+        "zh"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "fun",
+      "sub": "interactive-games",
+      "name_en": "Cyberpunk Periodic Table",
+      "name_zh": "赛博朋克元素周期表",
+      "url": "https://github.com/SeanWong17/Future-Style-Periodic-Table",
+      "desc_en": "Interactive periodic table redesigned in a futuristic cyberpunk aesthetic.",
+      "desc_zh": "赛博朋克视觉风格的互动元素周期表。",
+      "tags": [
+        "oss",
+        "free",
+        "web"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "fun",
+      "sub": "interactive-games",
+      "name_en": "Cat TV",
+      "name_zh": "Cat TV",
+      "url": "https://cat-tv.net/",
+      "desc_en": "Place animated critters on screen to entertain your cat.",
+      "desc_zh": "在画布上添加动态小生物给猫咪解闷看屏。",
+      "tags": [
+        "free",
+        "web"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "fun",
+      "sub": "interactive-games",
+      "name_en": "BongoCat",
+      "name_zh": "BongoCat",
+      "url": "https://github.com/ayangweb/BongoCat",
+      "desc_en": "Cross-platform open-source desktop pet reacting to your typing.",
+      "desc_zh": "支持多平台的开源可爱桌面宠物。",
+      "tags": [
+        "oss",
+        "free",
+        "desktop"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "fun",
+      "sub": "interactive-games",
+      "name_en": "Cam Run",
+      "name_zh": "Cam Run",
+      "url": "https://github.com/Jamesun921/cam-run",
+      "desc_en": "Open-source running game controlled through your webcam motion.",
+      "desc_zh": "对着摄像头运动操控的开源体感跑步游戏。",
+      "tags": [
+        "oss",
+        "free",
+        "web"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "fun",
+      "sub": "interactive-games",
+      "name_en": "Retro Nokia 3D",
+      "name_zh": "复古诺基亚 3D",
+      "url": "https://chaz.fun/",
+      "desc_en": "Playable 3D recreation of a classic Nokia phone right in the browser.",
+      "desc_zh": "可开机操作的经典诺基亚手机 3D 复古建模。",
+      "tags": [
+        "free",
+        "web"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "fun",
+      "sub": "interactive-games",
+      "name_en": "EmulatorGamer",
+      "name_zh": "经典游戏模拟器",
+      "url": "https://emulatorgamer.com/games",
+      "desc_en": "Play classic retro console games directly in your browser.",
+      "desc_zh": "在线游玩各类老游戏机经典作品。",
+      "tags": [
+        "free",
+        "web"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "fun",
+      "sub": "interactive-games",
+      "name_en": "screen.toys",
+      "name_zh": "screen.toys",
+      "url": "https://screen.toys/",
+      "desc_en": "Playful collection of bite-sized browser mini-games and toys.",
+      "desc_zh": "轻松解压的网页小游戏与互动玩具。",
+      "tags": [
+        "free",
+        "web"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "fun",
+      "sub": "interactive-games",
+      "name_en": "Learn Go Online",
+      "name_zh": "互动围棋教程",
+      "url": "https://online-go.com/learn-to-play-go",
+      "desc_en": "Interactive step-by-step Go (Weiqi) tutorial for complete beginners.",
+      "desc_zh": "从零开始分课讲解的在线互动围棋入门教程。",
+      "tags": [
+        "free",
+        "web"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "fun",
+      "sub": "interactive-games",
+      "name_en": "How to Draw",
+      "name_zh": "How to Draw",
+      "url": "https://www.howtodraw.ai/",
+      "desc_en": "Kid-friendly step-by-step drawing guides for cute animals.",
+      "desc_zh": "适合小朋友的分步小动物绘画指导网站。",
+      "tags": [
+        "free",
+        "web"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "fun",
+      "sub": "interactive-games",
+      "name_en": "ASCII Moon Phase",
+      "name_zh": "ASCII 月相",
+      "url": "https://asciimoon.com/",
+      "desc_en": "Displays tonight's exact moon phase rendered in crisp ASCII art.",
+      "desc_zh": "用极简 ASCII 字符实时展示当天月相。",
+      "tags": [
+        "free",
+        "web"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "fun",
+      "sub": "interactive-games",
+      "name_en": "PetPet GIF",
+      "name_zh": "PetPet GIF",
+      "url": "https://www.petpetgif.com/",
+      "desc_en": "Turn any photo into a cute head-patting PetPet GIF.",
+      "desc_zh": "一键制作宠物/头像摸头 GIF 动图。",
+      "tags": [
+        "free",
+        "web"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "fun",
+      "sub": "culture-misc",
+      "name_en": "One Character's Life",
+      "name_zh": "一个字的一生",
+      "url": "https://ivan666jjj.github.io/yigezi/",
+      "desc_en": "Trace Chinese character evolution from oracle bone script to seal, traditional & simplified forms.",
+      "desc_zh": "查询常用汉字字形演变：甲骨文、小篆、繁体与简体字源。",
+      "tags": [
+        "oss",
+        "free",
+        "web",
+        "zh"
+      ],
+      "featured": true
+    },
+    {
+      "cat": "fun",
+      "sub": "culture-misc",
+      "name_en": "Studio Ghibli Stills",
+      "name_zh": "吉卜力高清剧照",
+      "url": "https://www.ghibli.jp/works/",
+      "desc_en": "Hundreds of official high-resolution movie stills released by Studio Ghibli.",
+      "desc_zh": "吉卜力官方免费放出的数百张高清电影剧照。",
+      "tags": [
+        "free",
+        "web"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "fun",
+      "sub": "culture-misc",
+      "name_en": "guide.world",
+      "name_zh": "guide.world",
+      "url": "https://guide.world/",
+      "desc_en": "Curated archive of great travel essays from around the globe.",
+      "desc_zh": "精选世界各地优秀游记与散文阅读网站。",
+      "tags": [
+        "free",
+        "web",
+        "en"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "fun",
+      "sub": "culture-misc",
+      "name_en": "PlayPhrase",
+      "name_zh": "PlayPhrase",
+      "url": "https://www.playphrase.me/",
+      "desc_en": "Search any English phrase and watch matching movie scene clips.",
+      "desc_zh": "输入台词即可检索并播放对应电影片段。",
+      "tags": [
+        "free",
+        "web",
+        "en"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "fun",
+      "sub": "culture-misc",
+      "name_en": "BeddyStories",
+      "name_zh": "儿童睡前故事",
+      "url": "https://beddystories.com/zh",
+      "desc_en": "Collection of classic children's bedtime stories from around the world.",
+      "desc_zh": "全球经典儿童睡前故事合集。",
+      "tags": [
+        "free",
+        "web",
+        "zh"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "fun",
+      "sub": "culture-misc",
+      "name_en": "AI Sutras",
+      "name_zh": "AI 佛经",
+      "url": "https://rushiwowen.co/",
+      "desc_en": "Experimental site generating Buddhist-style texts with AI.",
+      "desc_zh": "创意实验网站：AI 生成佛经文本。",
+      "tags": [
+        "free",
+        "web",
+        "zh"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "fun",
+      "sub": "culture-misc",
+      "name_en": "Awesome Zhuiju Free",
+      "name_zh": "Awesome Zhuiju Free",
+      "url": "https://github.com/laoma2053/awesome-zhuiju-free",
+      "desc_en": "Community-curated list of free movie and TV streaming resources.",
+      "desc_zh": "整理免费追剧与影视资源的开源清单。",
+      "tags": [
+        "oss",
+        "free",
+        "zh"
+      ],
+      "featured": false
+    },
+    {
+      "cat": "fun",
+      "sub": "culture-misc",
+      "name_en": "Cat Cone Lamp (3D Print)",
+      "name_zh": "猫咪台灯 3D 打印",
+      "url": "https://www.printables.com/model/1076896-cat-cone-of-shame-lamp/files",
+      "desc_en": "Free STL files for 3D printing an adorable cat cone-of-shame lamp.",
+      "desc_zh": "可爱小猫伊丽莎白圈台灯的免费 3D 打印模型文件。",
+      "tags": [
+        "free",
+        "web"
+      ],
+      "featured": false
+    }
+  ]
+}

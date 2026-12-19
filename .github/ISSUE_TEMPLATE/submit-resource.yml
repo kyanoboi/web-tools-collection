@@ -1,0 +1,60 @@
+name: "✨ Submit a New Resource / 推荐新资源"
+description: Suggest a useful web tool, open-source app, or learning resource. / 推荐好用的网站、开源项目或学习资源。
+title: "[Add] "
+labels: ["new-resource"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Resource Name / 资源名称
+      placeholder: e.g., FFmpeg Explorer
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: URL / 链接地址
+      placeholder: https://example.com/
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category / 建议分类
+      options:
+        - "🤖 AI Tools & Agents / AI 工具与智能体"
+        - "🧰 Online Utilities & Productivity / 在线效率与办公工具"
+        - "🛠️ Developer Tools & Open Source / 开发工具与开源项目"
+        - "🎨 Design, Media & Web 3D / 设计、创意与 Web 3D"
+        - "📚 Learning, Math & Tech Reading / 学习资源、数学与技术阅读"
+        - "🌍 Data, Maps & Indie Dev / 数据地图与独立开发"
+        - "😄 Fun, Games & Exploration / 趣味网站、游戏与探索"
+    validations:
+      required: true
+  - type: textarea
+    id: description_en
+    attributes:
+      label: Description (English)
+      placeholder: One concise sentence describing what it does and why it stands out.
+    validations:
+      required: false
+  - type: textarea
+    id: description_zh
+    attributes:
+      label: 中文简介
+      placeholder: 用一句话介绍它的功能和亮点。
+    validations:
+      required: false
+  - type: checkboxes
+    id: tags
+    attributes:
+      label: Tags / 标签
+      options:
+        - label: Open Source / 开源 (oss)
+        - label: Free / 免费 (free)
+        - label: Web / 网页即用 (web)
+        - label: Local / 本地离线处理 (local)
+        - label: Desktop / 桌面端 (desktop)
+        - label: CLI / 命令行 (cli)
+        - label: Primarily Chinese / 中文 (zh)
+        - label: Primarily English / 英文 (en)

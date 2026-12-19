@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 340" width="1280" height="340" role="img" aria-label="Web Tools Collection Banner">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1020"/>
+      <stop offset="50%" stop-color="#111a34"/>
+      <stop offset="100%" stop-color="#0f2338"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="18%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="84%" cy="78%" r="45%">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="52%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#94a3b8" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1280" height="340" rx="20" fill="url(#bg)"/>
+  <rect width="1280" height="340" rx="20" fill="url(#grid)"/>
+  <rect width="1280" height="340" rx="20" fill="url(#glow1)"/>
+  <rect width="1280" height="340" rx="20" fill="url(#glow2)"/>
+  <rect x="1" y="1" width="1278" height="338" rx="19" fill="none" stroke="#334155" stroke-opacity="0.7" stroke-width="2"/>
+
+  <!-- Top accent bar -->
+  <rect x="64" y="46" width="84" height="5" rx="2.5" fill="url(#accent)"/>
+
+  <!-- Pill label -->
+  <rect x="164" y="34" width="212" height="29" rx="14.5" fill="#1e293b" fill-opacity="0.85" stroke="#475569" stroke-width="1"/>
+  <text x="270" y="53" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="600" fill="#cbd5e1" letter-spacing="0.8">EN / 中文 · CURATED LIST</text>
+
+  <!-- Title -->
+  <text x="64" y="138" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="60" font-weight="800" fill="#f8fafc" letter-spacing="-1.2">Web Tools Collection</text>
+
+  <!-- Subtitle EN -->
+  <text x="64" y="186" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="22" font-weight="400" fill="#cbd5e1">A bilingual curated directory of AI tools, open-source apps, dev utilities &amp; inspiring websites.</text>
+
+  <!-- Subtitle ZH -->
+  <text x="64" y="220" font-family="ui-sans-serif, system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="19" font-weight="400" fill="#94a3b8">精选 200+ 免费、开源与高颜值实用网站、AI 智能体及开发效率神器导航</text>
+
+  <!-- Feature Pills -->
+  <g font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, PingFang SC, sans-serif" font-size="14" font-weight="600">
+    <rect x="64" y="256" width="128" height="36" rx="10" fill="#0ea5e9" fill-opacity="0.16" stroke="#38bdf8" stroke-opacity="0.5"/>
+    <text x="128" y="279" text-anchor="middle" fill="#7dd3fc">219 Curated</text>
+
+    <rect x="206" y="256" width="136" height="36" rx="10" fill="#6366f1" fill-opacity="0.16" stroke="#818cf8" stroke-opacity="0.5"/>
+    <text x="274" y="279" text-anchor="middle" fill="#a5b4fc">7 Categories</text>
+
+    <rect x="356" y="256" width="150" height="36" rx="10" fill="#10b981" fill-opacity="0.16" stroke="#34d399" stroke-opacity="0.5"/>
+    <text x="431" y="279" text-anchor="middle" fill="#6ee7b7">Live Search UI</text>
+
+    <rect x="520" y="256" width="156" height="36" rx="10" fill="#f59e0b" fill-opacity="0.14" stroke="#fbbf24" stroke-opacity="0.45"/>
+    <text x="598" y="279" text-anchor="middle" fill="#fcd34d">Auto Link Check</text>
+  </g>
+
+  <!-- Decorative right-side cards -->
+  <g transform="translate(970, 56)" opacity="0.96">
+    <rect x="0" y="0" width="246" height="66" rx="14" fill="#1e293b" fill-opacity="0.72" stroke="#334155"/>
+    <circle cx="34" cy="33" r="16" fill="#0ea5e9" fill-opacity="0.22"/>
+    <text x="34" y="38" text-anchor="middle" font-size="16" font-family="ui-sans-serif, system-ui, sans-serif">🤖</text>
+    <rect x="64" y="22" width="126" height="10" rx="5" fill="#e2e8f0" fill-opacity="0.88"/>
+    <rect x="64" y="40" width="88" height="8" rx="4" fill="#64748b" fill-opacity="0.75"/>
+
+    <rect x="-18" y="82" width="246" height="66" rx="14" fill="#1e293b" fill-opacity="0.82" stroke="#475569"/>
+    <circle cx="16" cy="115" r="16" fill="#818cf8" fill-opacity="0.24"/>
+    <text x="16" y="120" text-anchor="middle" font-size="16" font-family="ui-sans-serif, system-ui, sans-serif">🧰</text>
+    <rect x="46" y="104" width="140" height="10" rx="5" fill="#e2e8f0" fill-opacity="0.92"/>
+    <rect x="46" y="122" width="104" height="8" rx="4" fill="#64748b" fill-opacity="0.8"/>
+
+    <rect x="8" y="164" width="246" height="66" rx="14" fill="#1e293b" fill-opacity="0.72" stroke="#334155"/>
+    <circle cx="42" cy="197" r="16" fill="#34d399" fill-opacity="0.22"/>
+    <text x="42" y="202" text-anchor="middle" font-size="16" font-family="ui-sans-serif, system-ui, sans-serif">🎨</text>
+    <rect x="72" y="186" width="114" height="10" rx="5" fill="#e2e8f0" fill-opacity="0.88"/>
+    <rect x="72" y="204" width="132" height="8" rx="4" fill="#64748b" fill-opacity="0.75"/>
+  </g>
+</svg>
