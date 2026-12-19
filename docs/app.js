@@ -15,15 +15,16 @@
 
   const I18N = {
     en: {
-      brandTitle: "Web Tools Collection",
-      brandSub: "Bilingual Curated Directory",
+      pageTitle: "WebGems",
+      brandTitle: "WebGems",
+      brandSub: "Useful tools & neat web finds",
       langSwitch: "中文",
       submit: "+ Submit",
       star: "★ Star",
-      heroPill: `EN / 中文 · Updated ${data.meta.updated}`,
-      heroTitle: "Discover useful web tools, AI apps & open-source gems.",
+      heroPill: `Updated ${data.meta.updated}`,
+      heroTitle: "Useful, fun websites worth keeping.",
       heroDesc:
-        "A curated bilingual directory cleaned of dead links and organized with instant search, tag filters, and local bookmarks.",
+        "Discover standout AI tools, open-source apps, and creative corners of the web — all searchable in one place.",
       searchPlaceholder: "Search tools, descriptions, domains, or tags... (Press /)",
       tagLabel: "Tags:",
       reset: "Reset filters",
@@ -41,20 +42,21 @@
       pickBadge: "Pick",
       emptyTitle: "No matching tools found",
       emptyDesc: "Try a different keyword or clear your active filters.",
-      footerText: 'Generated from <code>data/resources.json</code> · Open-source under MIT License.',
+      footerText: 'Powered by <code>data/resources.json</code> · Open-source under MIT License.',
       bookmarkAdd: "Save bookmark",
       bookmarkRemove: "Remove bookmark",
     },
     zh: {
-      brandTitle: "精选实用网站与工具合集",
-      brandSub: "中英双语开源导航站",
+      pageTitle: "宝藏工具箱",
+      brandTitle: "宝藏工具箱",
+      brandSub: "好用工具与有趣网站",
       langSwitch: "EN",
       submit: "+ 推荐网站",
       star: "★ Star",
-      heroPill: `中英双语 · 更新于 ${data.meta.updated}`,
-      heroTitle: "发现好用的 AI 工具、开源项目与宝藏网站。",
-      heroDesc: "统一排版、剔除死链、中英双语整理，支持实时搜索、标签筛选与浏览器本地收藏。",
-      searchPlaceholder: "搜索工具名称、描述、域名或标签...（按 / 快捷聚焦）",
+      heroPill: `持续更新 · ${data.meta.updated}`,
+      heroTitle: "好用、有趣，值得留下的网站",
+      heroDesc: "汇聚值得一试的 AI 工具、开源项目与创意网页，随搜随用，持续发现新惊喜。",
+      searchPlaceholder: "搜索名称、简介、域名或标签...（按 / 聚焦）",
       tagLabel: "标签：",
       reset: "重置筛选",
       all: "全部",
@@ -63,15 +65,15 @@
       sortCurated: "默认排序",
       sortFeatured: "精选优先",
       sortName: "名称 (A–Z)",
-      showing: (n, total) => `显示 ${n} / ${total} 个资源`,
+      showing: (n, total) => `显示 ${n} / ${total} 个收录`,
       statsResources: "精选收录",
       statsOss: "开源项目",
-      statsCats: "大分类",
+      statsCats: "分类",
       statsSaved: "我的收藏",
       pickBadge: "精选",
-      emptyTitle: "没有找到匹配的资源",
-      emptyDesc: "换个关键词试试，或清除当前筛选条件。",
-      footerText: '由 <code>data/resources.json</code> 自动生成 · 基于 MIT 协议开源。',
+      emptyTitle: "没找到相关网站",
+      emptyDesc: "换个关键词试试，或者清空筛选条件。",
+      footerText: '数据源 <code>data/resources.json</code> · 基于 MIT 协议开源。',
       bookmarkAdd: "加入收藏",
       bookmarkRemove: "取消收藏",
     },
@@ -196,6 +198,7 @@
   function applyStaticText() {
     const t = I18N[state.lang];
     document.documentElement.lang = state.lang === "zh" ? "zh-CN" : "en";
+    document.title = t.pageTitle;
     el.brandTitle.textContent = t.brandTitle;
     el.brandSub.textContent = t.brandSub;
     el.langToggle.textContent = t.langSwitch;

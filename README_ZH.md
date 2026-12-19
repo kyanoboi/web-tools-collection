@@ -1,11 +1,11 @@
 <p align="center">
   <a href="https://github.com/kyanoboi/web-tools-collection">
-    <img src="./assets/banner.svg" alt="Web Tools Collection Banner" width="100%">
+    <img src="./assets/banner.svg" alt="WebGems Banner" width="100%">
   </a>
 </p>
 
 <p align="center">
-  <a href="./README.md">English</a> · <strong>简体中文</strong> · <a href="./docs/index.html">在线导航源码</a> · <a href="https://kyanoboi.github.io/web-tools-collection/">可搜索导航站</a>
+  <a href="./README.md">English</a> · <strong>简体中文</strong> · <a href="https://kyanoboi.github.io/web-tools-collection/">打开在线搜索版</a>
 </p>
 
 <p align="center">
@@ -18,9 +18,9 @@
   <a href="./CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square" alt="PRs Welcome"></a>
 </p>
 
-> 面向全球的中英双语精选导航，收录 **219 个高价值 AI 工具、开源软件、在线效率神器、学习资源与有趣网站**——统一排版、清晰分类、标签筛选、定期死链检测。
+> 收录 **219 个好用、有趣、值得留下的网站**，涵盖 AI 工具、开源软件、效率神器与学习资料，持续精选更新。
 
-🔎 **想要更快的体验？** 欢迎使用 [可搜索网页导航站](https://kyanoboi.github.io/web-tools-collection/)（支持中英切换、实时搜索、标签筛选、暗色模式与本地收藏）。
+🔎 **想更快翻找？** 可以直接打开 [宝藏工具箱](https://kyanoboi.github.io/web-tools-collection/) —— 支持实时搜索、标签筛选、暗色模式与本地收藏。
 
 ---
 
