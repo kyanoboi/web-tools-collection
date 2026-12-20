@@ -103,7 +103,7 @@ def render_readme(data: dict, lang: str) -> str:
     # Banner
     lines.append('<p align="center">')
     lines.append('  <a href="https://github.com/kyanoboi/web-tools-collection">')
-    lines.append('    <img src="./assets/banner.svg" alt="WebGems Banner" width="100%">')
+    lines.append('    <img src="./assets/banner.svg" alt="KORE — 奇点索引 Banner" width="100%">')
     lines.append('  </a>')
     lines.append('</p>')
     lines.append("")
@@ -111,17 +111,17 @@ def render_readme(data: dict, lang: str) -> str:
     # Language switch + badges
     lines.append('<p align="center">')
     if lang == "en":
-        lines.append('  <strong>English</strong> · <a href="./README_ZH.md">简体中文</a> · <a href="' + homepage + '">Browse &amp; Search Online</a>')
+        lines.append('  <strong>English</strong> · <a href="./README_ZH.md">简体中文</a> · <a href="' + homepage + '">Launch KORE Index</a>')
     else:
-        lines.append('  <a href="./README.md">English</a> · <strong>简体中文</strong> · <a href="' + homepage + '">打开在线搜索版</a>')
+        lines.append('  <a href="./README.md">English</a> · <strong>简体中文</strong> · <a href="' + homepage + '">打开奇点索引</a>')
     lines.append('</p>')
     lines.append("")
 
     lines.append('<p align="center">')
-    lines.append(f'  <a href="https://github.com/{repo}/stargazers"><img src="https://img.shields.io/github/stars/{repo}?style=flat-square&color=f59e0b" alt="Stars"></a>')
-    lines.append(f'  <img src="https://img.shields.io/badge/Resources-{total}-0ea5e9?style=flat-square" alt="Resources count">')
+    lines.append(f'  <a href="https://github.com/{repo}/stargazers"><img src="https://img.shields.io/github/stars/{repo}?style=flat-square&color=22d3ee" alt="Stars"></a>')
+    lines.append(f'  <img src="https://img.shields.io/badge/Nodes-{total}-0ea5e9?style=flat-square" alt="Resources count">')
     lines.append(f'  <img src="https://img.shields.io/badge/Open_Source-{oss_count}-10b981?style=flat-square" alt="Open Source count">')
-    lines.append(f'  <img src="https://img.shields.io/badge/Categories-{cat_count}-6366f1?style=flat-square" alt="Categories count">')
+    lines.append(f'  <img src="https://img.shields.io/badge/Sectors-{cat_count}-6366f1?style=flat-square" alt="Categories count">')
     lines.append(f'  <a href="https://github.com/{repo}/actions/workflows/link-check.yml"><img src="https://github.com/{repo}/actions/workflows/link-check.yml/badge.svg" alt="Link Check"></a>')
     lines.append(f'  <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-slate?style=flat-square" alt="License: MIT"></a>')
     lines.append(f'  <a href="./CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square" alt="PRs Welcome"></a>')
@@ -131,18 +131,18 @@ def render_readme(data: dict, lang: str) -> str:
     # Intro
     if lang == "en":
         lines.append(
-            f"> The best of the web hides in corners — here are **{total} dusted-off finds**: "
-            f"sharp AI tools, open-source projects, and delightful little websites."
+            f"> **Signal over noise.** A precision-indexed grid of **{total} AI systems, open-source engines, "
+            f"and sharp web utilities** — tagged, verified, and ready for instant lookup."
         )
         lines.append("")
-        lines.append(f"🔎 **Explore faster:** Visit [WebGems]({homepage}) for instant search, tags, dark mode, and local bookmarks.")
+        lines.append(f"⚡ **Fastest way to explore:** Open [KORE]({homepage}) — instant `⌘K` search, tag matrix, dark HUD UI, and local bookmarks.")
     else:
         lines.append(
-            f"> 互联网很大，好玩的都在角落——这里收藏了 **{total} 件闪光展品**："
-            f"从硬核开源神器、AI 工具到让人会心一笑的小玩具。"
+            f"> **穿越信息噪声，直达高能工具。** 收录 **{total} 个精选节点**："
+            f"涵盖 AI 系统、开源引擎、效率利器与硬核学习资源，统一标注并定期校验。"
         )
         lines.append("")
-        lines.append(f"🔎 **想更快逛馆？** 直接打开 [网页奇物馆]({homepage}) —— 实时搜索、标签筛选、暗色模式与本地收藏。")
+        lines.append(f"⚡ **更快检索：** 直接打开 [奇点索引]({homepage}) —— 毫秒级搜索（`⌘K`）、多维标签筛选、深空暗色界面与本地收藏。")
     lines.append("")
     lines.append("---")
     lines.append("")

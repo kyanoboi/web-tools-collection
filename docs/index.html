@@ -1,12 +1,12 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>WebGems · 网页奇物馆</title>
-  <meta name="description" content="From sharp open-source tools to delightful little toys — dusted off, tagged, and ready to explore." />
-  <meta property="og:title" content="WebGems · 网页奇物馆" />
-  <meta property="og:description" content="The best of the web hides in corners — discover AI tools, open-source apps, and creative little websites." />
+  <title>KORE · 奇点索引</title>
+  <meta name="description" content="A precision-indexed grid of AI systems, open-source engines, and sharp web utilities." />
+  <meta property="og:title" content="KORE · 奇点索引" />
+  <meta property="og:description" content="Signal over noise. Tools built for speed — AI systems, open-source engines, and high-signal web utilities." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://kyanoboi.github.io/web-tools-collection/" />
   <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
@@ -14,6 +14,7 @@
   <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
+  <div class="bg-grid" aria-hidden="true"></div>
   <div class="bg-glow bg-glow-1" aria-hidden="true"></div>
   <div class="bg-glow bg-glow-2" aria-hidden="true"></div>
 
@@ -24,15 +25,15 @@
           <img src="./favicon.svg" width="36" height="36" alt="" />
         </span>
         <span class="brand-text">
-          <strong id="brandTitle">WebGems</strong>
-          <span id="brandSub">Oddly useful corners of the web</span>
+          <strong id="brandTitle">KORE</strong>
+          <span id="brandSub">HIGH-SIGNAL WEB INDEX</span>
         </span>
       </a>
 
       <nav class="header-actions" aria-label="Primary actions">
         <button id="langToggle" class="btn btn-ghost" type="button" aria-label="Switch language">中文</button>
-        <button id="themeToggle" class="btn btn-ghost" type="button" aria-label="Toggle theme">🌙</button>
-        <a id="submitLink" class="btn btn-secondary" href="https://github.com/kyanoboi/web-tools-collection/issues/new?template=submit-resource.yml" target="_blank" rel="noopener noreferrer">+ Submit</a>
+        <button id="themeToggle" class="btn btn-ghost" type="button" aria-label="Toggle theme">☀️</button>
+        <a id="submitLink" class="btn btn-secondary" href="https://github.com/kyanoboi/web-tools-collection/issues/new?template=submit-resource.yml" target="_blank" rel="noopener noreferrer">+ SUBMIT</a>
         <a id="githubLink" class="btn btn-primary" href="https://github.com/kyanoboi/web-tools-collection" target="_blank" rel="noopener noreferrer">
           <span>★ Star</span>
         </a>
@@ -42,19 +43,19 @@
 
   <main id="top" class="container main-content">
     <section class="hero">
-      <div class="hero-pill" id="heroPill">219 finds on display · 2026-12-19</div>
-      <h1 id="heroTitle">The best of the web hides in corners.</h1>
+      <div class="hero-pill">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span id="heroPill">INDEX ONLINE · 219 NODES · 2026-12-19</span>
+      </div>
+      <h1 id="heroTitle">Signal over noise. Tools built for speed.</h1>
       <p id="heroDesc" class="hero-desc">
-        From sharp open-source tools to delightful little toys — dusted off, tagged, and ready to explore.
+        A precision-indexed grid of AI systems, open-source engines, and sharp web utilities — filterable in milliseconds.
       </p>
 
       <div class="search-wrap">
-        <svg class="search-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-          <circle cx="11" cy="11" r="8"></circle>
-          <path d="m21 21-4.3-4.3"></path>
-        </svg>
-        <input id="searchInput" type="search" autocomplete="off" spellcheck="false" placeholder="Search tools, descriptions, domains, or tags... (Press /)" />
-        <kbd class="search-kbd" aria-hidden="true">/</kbd>
+        <span class="search-prompt" aria-hidden="true">&gt;_</span>
+        <input id="searchInput" type="search" autocomplete="off" spellcheck="false" placeholder="Query tools, stacks, domains, tags..." />
+        <kbd class="search-kbd" aria-hidden="true">⌘K</kbd>
         <button id="clearSearch" class="clear-btn hidden" type="button" aria-label="Clear search">×</button>
       </div>
 
@@ -64,40 +65,40 @@
     <section class="controls" aria-label="Filters">
       <div class="cat-pills" id="catPills"></div>
       <div class="tag-row">
-        <span class="tag-label" id="tagFilterLabel">Tags:</span>
+        <span class="tag-label" id="tagFilterLabel">TAGS:</span>
         <div class="tag-pills" id="tagPills"></div>
-        <button id="resetFilters" class="btn-link hidden" type="button">Reset filters</button>
+        <button id="resetFilters" class="btn-link hidden" type="button">RESET</button>
       </div>
     </section>
 
     <div class="results-bar">
       <span id="resultsCount"></span>
       <select id="sortSelect" aria-label="Sort resources">
-        <option value="curated">Curated order</option>
-        <option value="featured">Featured first</option>
-        <option value="name">Name (A–Z)</option>
+        <option value="curated">DEFAULT</option>
+        <option value="featured">CORE FIRST</option>
+        <option value="name">A → Z</option>
       </select>
     </div>
 
     <section id="cardsGrid" class="cards-grid" aria-live="polite"></section>
 
     <div id="emptyState" class="empty-state hidden">
-      <div class="empty-emoji" aria-hidden="true">🔍</div>
-      <h3 id="emptyTitle">No matching tools found</h3>
-      <p id="emptyDesc">Try a different keyword or clear your active filters.</p>
-      <button id="emptyReset" class="btn btn-secondary" type="button">Reset all filters</button>
+      <span class="empty-code" aria-hidden="true">404 // NO_MATCH</span>
+      <h3 id="emptyTitle">ZERO SIGNALS MATCHED</h3>
+      <p id="emptyDesc">Refine your query or clear active filters.</p>
+      <button id="emptyReset" class="btn btn-secondary" type="button">RESET FILTERS</button>
     </div>
   </main>
 
   <footer class="site-footer">
     <div class="container footer-inner">
       <p id="footerText">
-        Generated from <code>data/resources.json</code> · Open-source under MIT License.
+        SOURCE: <code>data/resources.json</code> // MIT LICENSE
       </p>
       <div class="footer-links">
-        <a id="footerReadme" href="https://github.com/kyanoboi/web-tools-collection/blob/main/README.md" target="_blank" rel="noopener noreferrer">README (EN)</a>
-        <a id="footerReadmeZh" href="https://github.com/kyanoboi/web-tools-collection/blob/main/README_ZH.md" target="_blank" rel="noopener noreferrer">README (中文)</a>
-        <a id="footerContrib" href="https://github.com/kyanoboi/web-tools-collection/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener noreferrer">Contributing</a>
+        <a id="footerReadme" href="https://github.com/kyanoboi/web-tools-collection/blob/main/README.md" target="_blank" rel="noopener noreferrer">README.md</a>
+        <a id="footerReadmeZh" href="https://github.com/kyanoboi/web-tools-collection/blob/main/README_ZH.md" target="_blank" rel="noopener noreferrer">README_ZH.md</a>
+        <a id="footerContrib" href="https://github.com/kyanoboi/web-tools-collection/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener noreferrer">CONTRIBUTING</a>
       </div>
     </div>
   </footer>

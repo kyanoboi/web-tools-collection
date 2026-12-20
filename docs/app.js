@@ -15,79 +15,91 @@
 
   const I18N = {
     en: {
-      pageTitle: "WebGems",
-      brandTitle: "WebGems",
-      brandSub: "Oddly useful corners of the web",
+      pageTitle: "KORE · High-Signal Web Index",
+      brandTitle: "KORE",
+      brandSub: "HIGH-SIGNAL WEB INDEX",
       langSwitch: "中文",
-      submit: "+ Submit",
+      submit: "+ SUBMIT",
       star: "★ Star",
-      heroPill: `${data.items.length} finds on display · ${data.meta.updated}`,
-      heroTitle: "The best of the web hides in corners.",
+      heroPill: `INDEX ONLINE · ${data.items.length} NODES · ${data.meta.updated}`,
+      heroTitle: "Signal over noise. Tools built for speed.",
       heroDesc:
-        "From sharp open-source tools to delightful little toys — dusted off, tagged, and ready to explore.",
-      searchPlaceholder: "Search tools, domains, or curiosity tags... (Press /)",
-      tagLabel: "Tags:",
-      reset: "Reset filters",
-      all: "All",
-      featured: "⭐ Picks",
-      saved: "🔖 Saved",
-      sortCurated: "Curated order",
-      sortFeatured: "Featured first",
-      sortName: "Name (A–Z)",
-      showing: (n, total) => `Showing ${n} of ${total} exhibits`,
-      statsResources: "Exhibits",
-      statsOss: "Open Source",
-      statsCats: "Wings",
-      statsSaved: "Saved",
-      pickBadge: "Pick",
-      emptyTitle: "Nothing on this shelf yet",
-      emptyDesc: "Try another keyword or clear your active filters.",
-      footerText: 'Powered by <code>data/resources.json</code> · Open-source under MIT License.',
-      bookmarkAdd: "Save bookmark",
-      bookmarkRemove: "Remove bookmark",
+        "A precision-indexed grid of AI systems, open-source engines, and sharp web utilities — filterable in milliseconds.",
+      searchPlaceholder: "Query tools, stacks, domains, tags...",
+      tagLabel: "TAGS:",
+      reset: "RESET",
+      all: "ALL",
+      featured: "⚡ CORE",
+      saved: "🔖 SAVED",
+      sortCurated: "DEFAULT",
+      sortFeatured: "CORE FIRST",
+      sortName: "A → Z",
+      showing: (n, total) => `MATCHED ${n} / ${total} NODES`,
+      statsResources: "NODES",
+      statsOss: "OPEN SOURCE",
+      statsCats: "SECTORS",
+      statsSaved: "SAVED",
+      pickBadge: "CORE",
+      emptyTitle: "ZERO SIGNALS MATCHED",
+      emptyDesc: "Refine your query or clear active filters.",
+      footerText: 'SOURCE: <code>data/resources.json</code> // MIT LICENSE',
+      bookmarkAdd: "Save node",
+      bookmarkRemove: "Remove saved node",
     },
     zh: {
-      pageTitle: "网页奇物馆",
-      brandTitle: "网页奇物馆",
-      brandSub: "互联网里的奇怪与闪光",
+      pageTitle: "奇点索引 · KORE",
+      brandTitle: "奇点索引",
+      brandSub: "KORE // 高能网络工具索引",
       langSwitch: "EN",
-      submit: "+ 投递展品",
+      submit: "+ 提交节点",
       star: "★ Star",
-      heroPill: `已收录 ${data.items.length} 件展品 · ${data.meta.updated}`,
-      heroTitle: "互联网很大，好玩的都在角落",
-      heroDesc: "从硬核开源神器到让人会心一笑的小玩具，每件展品都替你拭去了灰尘。",
-      searchPlaceholder: "搜一搜奇物、域名或标签...（按 / 聚焦）",
-      tagLabel: "标签：",
-      reset: "重置筛选",
+      heroPill: `INDEX ONLINE · ${data.items.length} 个节点 · ${data.meta.updated}`,
+      heroTitle: "穿越信息噪声，直达高能工具",
+      heroDesc: "精选 AI 系统、开源引擎与高能网页工具，毫秒级检索、多维标签筛选，即开即用。",
+      searchPlaceholder: "检索工具、域名、技术栈或标签...",
+      tagLabel: "标签:",
+      reset: "重置",
       all: "全部",
-      featured: "⭐ 镇馆",
+      featured: "⚡ 核心",
       saved: "🔖 收藏",
-      sortCurated: "默认排序",
-      sortFeatured: "镇馆优先",
-      sortName: "名称 (A–Z)",
-      showing: (n, total) => `展示 ${n} / ${total} 件展品`,
-      statsResources: "件展品",
-      statsOss: "开源之作",
-      statsCats: "个展厅",
-      statsSaved: "我的收藏",
-      pickBadge: "镇馆",
-      emptyTitle: "这格展柜暂时空着",
-      emptyDesc: "换个关键词逛逛，或者清空筛选条件。",
-      footerText: '数据源 <code>data/resources.json</code> · 基于 MIT 协议开源。',
-      bookmarkAdd: "加入收藏",
+      sortCurated: "默认序",
+      sortFeatured: "核心优先",
+      sortName: "A → Z",
+      showing: (n, total) => `命中 ${n} / ${total} 个节点`,
+      statsResources: "节点",
+      statsOss: "开源",
+      statsCats: "分区",
+      statsSaved: "收藏",
+      pickBadge: "核心",
+      emptyTitle: "未检索到匹配节点",
+      emptyDesc: "试试其他关键词，或清空筛选条件。",
+      footerText: '数据源: <code>data/resources.json</code> // MIT LICENSE',
+      bookmarkAdd: "收藏节点",
       bookmarkRemove: "取消收藏",
     },
   };
 
-  const PALETTE = [
-    "#4f46e5",
+  // Tech-tinted neon-safe palette for tinted monogram badges
+  const PALETTE_DARK = [
+    "#22d3ee",
+    "#818cf8",
+    "#34d399",
+    "#38bdf8",
+    "#a78bfa",
+    "#60a5fa",
+    "#2dd4bf",
+    "#c084fc",
+  ];
+
+  const PALETTE_LIGHT = [
     "#0284c7",
+    "#4f46e5",
     "#059669",
+    "#0891b2",
     "#7c3aed",
-    "#db2777",
-    "#ea580c",
-    "#0d9488",
     "#2563eb",
+    "#0d9488",
+    "#9333ea",
   ];
 
   function detectLang() {
@@ -99,7 +111,7 @@
   function detectTheme() {
     const saved = localStorage.getItem(STORAGE_KEYS.theme);
     if (saved === "dark" || saved === "light") return saved;
-    return window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+    return "dark";
   }
 
   function loadBookmarks() {
@@ -153,6 +165,7 @@
   };
 
   const catLookup = Object.fromEntries(data.categories.map((c) => [c.id, c]));
+  const indexLookup = new Map(data.items.map((it, idx) => [it.url, String(idx + 1).padStart(3, "0")]));
 
   function getDomain(url) {
     try {
@@ -164,11 +177,12 @@
   }
 
   function hashColor(str) {
+    const palette = state.theme === "dark" ? PALETTE_DARK : PALETTE_LIGHT;
     let h = 0;
     for (let i = 0; i < str.length; i++) {
       h = (h * 31 + str.charCodeAt(i)) >>> 0;
     }
-    return PALETTE[h % PALETTE.length];
+    return palette[h % palette.length];
   }
 
   function monogramChar(name) {
@@ -225,13 +239,10 @@
     const total = data.items.length;
     const oss = data.items.filter((i) => i.tags.includes("oss")).length;
     el.statsRow.innerHTML = `
-      <span><strong>${total}</strong> ${t.statsResources}</span>
-      <span>·</span>
-      <span><strong>${oss}</strong> ${t.statsOss}</span>
-      <span>·</span>
-      <span><strong>${data.categories.length}</strong> ${t.statsCats}</span>
-      <span>·</span>
-      <span><strong>${state.bookmarks.size}</strong> ${t.statsSaved}</span>
+      <span class="stat-item"><strong>${total}</strong> ${t.statsResources}</span>
+      <span class="stat-item"><strong>${oss}</strong> ${t.statsOss}</span>
+      <span class="stat-item"><strong>${data.categories.length}</strong> ${t.statsCats}</span>
+      <span class="stat-item"><strong>${state.bookmarks.size}</strong> ${t.statsSaved}</span>
     `;
   }
 
@@ -262,7 +273,7 @@
         (b) => `
         <button type="button" class="pill ${state.cat === b.id ? "active" : ""}" data-cat="${escapeHtml(b.id)}">
           <span>${escapeHtml(b.label)}</span>
-          <span class="count">${b.count}</span>
+          <span class="count">${String(b.count).padStart(2, "0")}</span>
         </button>`
       )
       .join("");
@@ -343,9 +354,11 @@
         const domain = getDomain(it.url);
         const cat = catLookup[it.cat];
         const saved = state.bookmarks.has(it.url);
+        const nodeId = indexLookup.get(it.url) || "000";
+        const color = hashColor(domain);
         const badges = [];
         if (it.featured) {
-          badges.push(`<span class="badge badge-featured">★ ${escapeHtml(t.pickBadge)}</span>`);
+          badges.push(`<span class="badge badge-featured">⚡ ${escapeHtml(t.pickBadge)}</span>`);
         }
         it.tags.forEach((tid) => {
           const cls = tid === "oss" ? "badge badge-oss" : "badge";
@@ -356,9 +369,12 @@
           <article class="card ${it.featured ? "featured" : ""}">
             <div class="card-head">
               <div class="card-title-wrap">
-                <span class="monogram" style="background:${hashColor(domain)}" aria-hidden="true">${escapeHtml(monogramChar(name))}</span>
+                <span class="monogram" style="color:${color}" aria-hidden="true">${escapeHtml(monogramChar(name))}</span>
                 <div class="card-title-meta">
-                  <a class="card-title" href="${escapeHtml(it.url)}" target="_blank" rel="noopener noreferrer" title="${escapeHtml(name)}">${escapeHtml(name)}</a>
+                  <a class="card-title" href="${escapeHtml(it.url)}" target="_blank" rel="noopener noreferrer" title="${escapeHtml(name)}">
+                    <span class="card-title-label">${escapeHtml(name)}</span>
+                    <span class="card-launch" aria-hidden="true">↗</span>
+                  </a>
                   <span class="card-domain">${escapeHtml(domain)}</span>
                 </div>
               </div>
@@ -373,7 +389,10 @@
             <p class="card-desc">${escapeHtml(desc)}</p>
             <div class="card-foot">
               <div class="card-tags">${badges.join("")}</div>
-              <span class="card-cat">${escapeHtml(cat ? cat.icon : "")}</span>
+              <div class="card-meta-right">
+                <span class="node-id">#${nodeId}</span>
+                <span class="card-cat">${escapeHtml(cat ? cat.icon : "")}</span>
+              </div>
             </div>
           </article>`;
       })
@@ -409,6 +428,7 @@
   el.themeToggle.addEventListener("click", () => {
     state.theme = state.theme === "dark" ? "light" : "dark";
     applyTheme();
+    renderCards();
   });
 
   el.searchInput.addEventListener("input", (e) => {

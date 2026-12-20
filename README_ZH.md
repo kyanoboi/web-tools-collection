@@ -1,26 +1,26 @@
 <p align="center">
   <a href="https://github.com/kyanoboi/web-tools-collection">
-    <img src="./assets/banner.svg" alt="WebGems Banner" width="100%">
+    <img src="./assets/banner.svg" alt="KORE — 奇点索引 Banner" width="100%">
   </a>
 </p>
 
 <p align="center">
-  <a href="./README.md">English</a> · <strong>简体中文</strong> · <a href="https://kyanoboi.github.io/web-tools-collection/">打开在线搜索版</a>
+  <a href="./README.md">English</a> · <strong>简体中文</strong> · <a href="https://kyanoboi.github.io/web-tools-collection/">打开奇点索引</a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/kyanoboi/web-tools-collection/stargazers"><img src="https://img.shields.io/github/stars/kyanoboi/web-tools-collection?style=flat-square&color=f59e0b" alt="Stars"></a>
-  <img src="https://img.shields.io/badge/Resources-219-0ea5e9?style=flat-square" alt="Resources count">
+  <a href="https://github.com/kyanoboi/web-tools-collection/stargazers"><img src="https://img.shields.io/github/stars/kyanoboi/web-tools-collection?style=flat-square&color=22d3ee" alt="Stars"></a>
+  <img src="https://img.shields.io/badge/Nodes-219-0ea5e9?style=flat-square" alt="Resources count">
   <img src="https://img.shields.io/badge/Open_Source-101-10b981?style=flat-square" alt="Open Source count">
-  <img src="https://img.shields.io/badge/Categories-7-6366f1?style=flat-square" alt="Categories count">
+  <img src="https://img.shields.io/badge/Sectors-7-6366f1?style=flat-square" alt="Categories count">
   <a href="https://github.com/kyanoboi/web-tools-collection/actions/workflows/link-check.yml"><img src="https://github.com/kyanoboi/web-tools-collection/actions/workflows/link-check.yml/badge.svg" alt="Link Check"></a>
   <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-slate?style=flat-square" alt="License: MIT"></a>
   <a href="./CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square" alt="PRs Welcome"></a>
 </p>
 
-> 互联网很大，好玩的都在角落——这里收藏了 **219 件闪光展品**：从硬核开源神器、AI 工具到让人会心一笑的小玩具。
+> **穿越信息噪声，直达高能工具。** 收录 **219 个精选节点**：涵盖 AI 系统、开源引擎、效率利器与硬核学习资源，统一标注并定期校验。
 
-🔎 **想更快逛馆？** 直接打开 [网页奇物馆](https://kyanoboi.github.io/web-tools-collection/) —— 实时搜索、标签筛选、暗色模式与本地收藏。
+⚡ **更快检索：** 直接打开 [奇点索引](https://kyanoboi.github.io/web-tools-collection/) —— 毫秒级搜索（`⌘K`）、多维标签筛选、深空暗色界面与本地收藏。
 
 ---
 
