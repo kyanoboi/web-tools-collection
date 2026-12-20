@@ -103,7 +103,7 @@ def render_readme(data: dict, lang: str) -> str:
     # Banner
     lines.append('<p align="center">')
     lines.append('  <a href="https://github.com/kyanoboi/web-tools-collection">')
-    lines.append('    <img src="./assets/banner.svg" alt="KORE — 奇点索引 Banner" width="100%">')
+    lines.append('    <img src="./assets/banner.svg" alt="Keeper — 偶得 Banner" width="100%">')
     lines.append('  </a>')
     lines.append('</p>')
     lines.append("")
@@ -111,17 +111,17 @@ def render_readme(data: dict, lang: str) -> str:
     # Language switch + badges
     lines.append('<p align="center">')
     if lang == "en":
-        lines.append('  <strong>English</strong> · <a href="./README_ZH.md">简体中文</a> · <a href="' + homepage + '">Launch KORE Index</a>')
+        lines.append('  <strong>English</strong> · <a href="./README_ZH.md">简体中文</a> · <a href="' + homepage + '">Open Keeper</a>')
     else:
-        lines.append('  <a href="./README.md">English</a> · <strong>简体中文</strong> · <a href="' + homepage + '">打开奇点索引</a>')
+        lines.append('  <a href="./README.md">English</a> · <strong>简体中文</strong> · <a href="' + homepage + '">打开偶得</a>')
     lines.append('</p>')
     lines.append("")
 
     lines.append('<p align="center">')
-    lines.append(f'  <a href="https://github.com/{repo}/stargazers"><img src="https://img.shields.io/github/stars/{repo}?style=flat-square&color=22d3ee" alt="Stars"></a>')
-    lines.append(f'  <img src="https://img.shields.io/badge/Nodes-{total}-0ea5e9?style=flat-square" alt="Resources count">')
-    lines.append(f'  <img src="https://img.shields.io/badge/Open_Source-{oss_count}-10b981?style=flat-square" alt="Open Source count">')
-    lines.append(f'  <img src="https://img.shields.io/badge/Sectors-{cat_count}-6366f1?style=flat-square" alt="Categories count">')
+    lines.append(f'  <a href="https://github.com/{repo}/stargazers"><img src="https://img.shields.io/github/stars/{repo}?style=flat-square&color=1d1d1f" alt="Stars"></a>')
+    lines.append(f'  <img src="https://img.shields.io/badge/Curated-{total}-2997ff?style=flat-square" alt="Resources count">')
+    lines.append(f'  <img src="https://img.shields.io/badge/Open_Source-{oss_count}-30d158?style=flat-square" alt="Open Source count">')
+    lines.append(f'  <img src="https://img.shields.io/badge/Categories-{cat_count}-6e6e73?style=flat-square" alt="Categories count">')
     lines.append(f'  <a href="https://github.com/{repo}/actions/workflows/link-check.yml"><img src="https://github.com/{repo}/actions/workflows/link-check.yml/badge.svg" alt="Link Check"></a>')
     lines.append(f'  <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-slate?style=flat-square" alt="License: MIT"></a>')
     lines.append(f'  <a href="./CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square" alt="PRs Welcome"></a>')
@@ -131,18 +131,18 @@ def render_readme(data: dict, lang: str) -> str:
     # Intro
     if lang == "en":
         lines.append(
-            f"> **Signal over noise.** A precision-indexed grid of **{total} AI systems, open-source engines, "
-            f"and sharp web utilities** — tagged, verified, and ready for instant lookup."
+            f"> **Good finds. Worth keeping.** *{total} AI tools, open-source apps, and thoughtful websites* — "
+            f"quietly curated, neatly tagged, and kept clean."
         )
         lines.append("")
-        lines.append(f"⚡ **Fastest way to explore:** Open [KORE]({homepage}) — instant `⌘K` search, tag matrix, dark HUD UI, and local bookmarks.")
+        lines.append(f"Browse the searchable directory at [Keeper]({homepage}) — press `⌘K` to find anything instantly.")
     else:
         lines.append(
-            f"> **穿越信息噪声，直达高能工具。** 收录 **{total} 个精选节点**："
-            f"涵盖 AI 系统、开源引擎、效率利器与硬核学习资源，统一标注并定期校验。"
+            f"> **好东西，值得留下来。** 收录 **{total} 个精选 AI 工具、开源项目与值得打开的网页**，"
+            f"删繁就简，随手可查。"
         )
         lines.append("")
-        lines.append(f"⚡ **更快检索：** 直接打开 [奇点索引]({homepage}) —— 毫秒级搜索（`⌘K`）、多维标签筛选、深空暗色界面与本地收藏。")
+        lines.append(f"打开 [偶得]({homepage}) 体验更快的搜索与筛选，按下 `⌘K` 即可直达。")
     lines.append("")
     lines.append("---")
     lines.append("")
