@@ -1,124 +1,57 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 340" width="1280" height="340" role="img" aria-label="KORE — 奇点索引 Banner">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 340" width="1280" height="340" role="img" aria-label="Keeper — 偶得 Banner">
   <defs>
-    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#04070f"/>
-      <stop offset="52%" stop-color="#091124"/>
-      <stop offset="100%" stop-color="#0b182e"/>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0b0c10"/>
+      <stop offset="100%" stop-color="#020203"/>
     </linearGradient>
-    <radialGradient id="glow1" cx="14%" cy="22%" r="46%">
-      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.24"/>
-      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+    <radialGradient id="sheen" cx="50%" cy="0%" r="72%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.10"/>
+      <stop offset="45%" stop-color="#60a5fa" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="glow2" cx="84%" cy="55%" r="44%">
-      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.26"/>
-      <stop offset="100%" stop-color="#6366f1" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#22d3ee"/>
-      <stop offset="55%" stop-color="#818cf8"/>
-      <stop offset="100%" stop-color="#34d399"/>
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#a1a1aa"/>
     </linearGradient>
-    <linearGradient id="kbg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#050811"/>
-      <stop offset="100%" stop-color="#111a34"/>
+    <linearGradient id="kbg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#22252e"/>
+      <stop offset="100%" stop-color="#090a0e"/>
     </linearGradient>
-    <linearGradient id="kborder" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.85"/>
-      <stop offset="50%" stop-color="#6366f1" stop-opacity="0.5"/>
-      <stop offset="100%" stop-color="#10b981" stop-opacity="0.75"/>
-    </linearGradient>
-    <linearGradient id="stemGrad" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#f8fafc"/>
-      <stop offset="100%" stop-color="#94a3b8"/>
+    <linearGradient id="stem" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#d4d4d8"/>
     </linearGradient>
     <linearGradient id="armTop" x1="0%" y1="100%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#38bdf8"/>
-      <stop offset="55%" stop-color="#22d3ee"/>
-      <stop offset="100%" stop-color="#cffafe"/>
+      <stop offset="0%" stop-color="#e4e4e7"/>
+      <stop offset="100%" stop-color="#ffffff"/>
     </linearGradient>
     <linearGradient id="armBot" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#6366f1"/>
-      <stop offset="58%" stop-color="#818cf8"/>
-      <stop offset="100%" stop-color="#34d399"/>
+      <stop offset="0%" stop-color="#71717a"/>
+      <stop offset="100%" stop-color="#a1a1aa"/>
     </linearGradient>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#38bdf8" stroke-opacity="0.065" stroke-width="1"/>
-    </pattern>
   </defs>
 
-  <!-- Base HUD canvas -->
-  <rect width="1280" height="340" rx="18" fill="url(#bg)"/>
-  <rect width="1280" height="340" rx="18" fill="url(#grid)"/>
-  <rect width="1280" height="340" rx="18" fill="url(#glow1)"/>
-  <rect width="1280" height="340" rx="18" fill="url(#glow2)"/>
-  <rect x="1" y="1" width="1278" height="338" rx="17" fill="none" stroke="#1e293b" stroke-width="2"/>
+  <!-- Quiet obsidian canvas -->
+  <rect width="1280" height="340" rx="22" fill="url(#bg)"/>
+  <rect width="1280" height="340" rx="22" fill="url(#sheen)"/>
+  <rect x="0.75" y="0.75" width="1278.5" height="338.5" rx="21.25" fill="none" stroke="#ffffff" stroke-opacity="0.1" stroke-width="1"/>
 
-  <!-- Precision corner brackets -->
-  <path d="M 18 38 L 18 18 L 38 18 M 1242 18 L 1262 18 L 1262 38 M 18 302 L 18 322 L 38 322 M 1242 322 L 1262 322 L 1262 302" fill="none" stroke="#22d3ee" stroke-opacity="0.48" stroke-width="2"/>
-
-  <!-- Top telemetry bar -->
-  <circle cx="70" cy="50" r="4.5" fill="#10b981"/>
-  <text x="86" y="54" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" fill="#22d3ee" letter-spacing="1.6">INDEX ONLINE // HIGH-SIGNAL WEB DIRECTORY</text>
-  <rect x="64" y="68" width="128" height="2" fill="url(#accent)" opacity="0.85"/>
-
-  <!-- K Logo Mark + Wordmark -->
-  <g transform="translate(64, 92) scale(1.16)">
-    <rect width="64" height="64" rx="13" fill="url(#kbg)"/>
-    <rect x="1" y="1" width="62" height="62" rx="12" fill="none" stroke="url(#kborder)" stroke-width="1.5"/>
-    <path d="M 7 12 L 7 7 L 12 7 M 52 7 L 57 7 L 57 12 M 7 52 L 7 57 L 12 57 M 52 57 L 57 57 L 57 52" fill="none" stroke="#22d3ee" stroke-opacity="0.32" stroke-width="1"/>
-    <polygon points="13.5,17.5 17,14 23,14 23,50 13.5,50" fill="url(#stemGrad)"/>
-    <polygon points="26.5,33.5 36.2,33.5 49,50 38.6,50" fill="url(#armBot)"/>
-    <polygon points="26.5,30.5 38.6,14 49,14 36.2,30.5" fill="url(#armTop)"/>
-    <polygon points="48.5,27 53.5,32 48.5,37 43.5,32" fill="#e0f2fe"/>
-  </g>
-  <text x="160" y="150" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="62" font-weight="800" fill="#f8fafc" letter-spacing="4">KORE</text>
-  <text x="382" y="147" font-family="ui-sans-serif, system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="30" font-weight="600" fill="#64748b">/</text>
-  <text x="410" y="147" font-family="ui-sans-serif, system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="34" font-weight="700" fill="#cbd5e1" letter-spacing="2">奇点索引</text>
-
-  <!-- Tagline EN / ZH -->
-  <text x="64" y="200" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="21" font-weight="400" fill="#cbd5e1">Signal over noise. Tools built for speed.</text>
-  <text x="64" y="232" font-family="ui-sans-serif, system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="400" fill="#94a3b8">穿越信息噪声，直达 AI 系统、开源引擎与高能网页工具</text>
-
-  <!-- Monospace Telemetry Pills -->
-  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600" letter-spacing="0.6">
-    <rect x="64" y="264" width="128" height="32" rx="6" fill="#083344" fill-opacity="0.7" stroke="#22d3ee" stroke-opacity="0.5"/>
-    <text x="128" y="284" text-anchor="middle" fill="#67e8f9">219 NODES</text>
-
-    <rect x="206" y="264" width="118" height="32" rx="6" fill="#064e3b" fill-opacity="0.5" stroke="#10b981" stroke-opacity="0.5"/>
-    <text x="265" y="284" text-anchor="middle" fill="#6ee7b7">101 OSS</text>
-
-    <rect x="338" y="264" width="126" height="32" rx="6" fill="#1e1b4b" fill-opacity="0.72" stroke="#818cf8" stroke-opacity="0.5"/>
-    <text x="401" y="284" text-anchor="middle" fill="#c7d2fe">7 SECTORS</text>
-
-    <rect x="478" y="264" width="144" height="32" rx="6" fill="#0f172a" fill-opacity="0.9" stroke="#334155"/>
-    <text x="550" y="284" text-anchor="middle" fill="#94a3b8">AUTO-VERIFIED</text>
+  <!-- Centered minimalist K emblem -->
+  <g transform="translate(604, 48) scale(1.125)">
+    <rect width="64" height="64" rx="15" fill="url(#kbg)"/>
+    <rect x="0.75" y="0.75" width="62.5" height="62.5" rx="14.25" fill="none" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1"/>
+    <rect x="17.5" y="16" width="7.2" height="32" rx="1.6" fill="url(#stem)"/>
+    <polygon points="34.2,31.2 48.2,48 40.2,48 27.2,32.2" fill="url(#armBot)"/>
+    <polygon points="27.2,32.2 40.2,16 48.2,16 34.2,32.6" fill="url(#armTop)"/>
   </g>
 
-  <!-- Right-side Radar / Orbital Node Graphic -->
-  <g transform="translate(1065, 170)">
-    <circle r="126" fill="none" stroke="#1e293b" stroke-width="1"/>
-    <circle r="92" fill="none" stroke="#22d3ee" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="4 6"/>
-    <circle r="56" fill="none" stroke="#6366f1" stroke-opacity="0.34" stroke-width="1.2"/>
-    <circle r="20" fill="#083344" fill-opacity="0.8" stroke="#22d3ee" stroke-opacity="0.7" stroke-width="1.5"/>
-    <line x1="-136" y1="0" x2="136" y2="0" stroke="#38bdf8" stroke-opacity="0.14" stroke-width="1"/>
-    <line x1="0" y1="-136" x2="0" y2="136" stroke="#38bdf8" stroke-opacity="0.14" stroke-width="1"/>
+  <!-- Centered Apple Pro wordmark -->
+  <text x="640" y="192" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, SF Pro Display, Segoe UI, Roboto, PingFang SC, sans-serif" font-size="60" font-weight="700" fill="url(#titleGrad)" letter-spacing="-1.6">Keeper <tspan fill="#52525b" font-weight="300">·</tspan> <tspan font-weight="600" letter-spacing="2">偶得</tspan></text>
 
-    <!-- Signal arcs -->
-    <path d="M 0 -92 A 92 92 0 0 1 82 -42" fill="none" stroke="#22d3ee" stroke-width="2.5" stroke-linecap="round"/>
-    <path d="M -56 0 A 56 56 0 0 0 28 48.5" fill="none" stroke="#34d399" stroke-width="2" stroke-linecap="round"/>
+  <!-- Calm single-line tagline -->
+  <text x="640" y="238" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, SF Pro Text, Segoe UI, Roboto, PingFang SC, sans-serif" font-size="21" font-weight="400" fill="#a1a1aa" letter-spacing="-0.2">Good finds. Worth keeping.  ·  好东西，值得留下来。</text>
 
-    <!-- Connecting circuit lines -->
-    <polyline points="0,0 64,-66 86,-66" fill="none" stroke="#22d3ee" stroke-opacity="0.45" stroke-width="1"/>
-    <polyline points="0,0 -78,48 -102,48" fill="none" stroke="#818cf8" stroke-opacity="0.45" stroke-width="1"/>
-
-    <!-- Satellite nodes -->
-    <circle cx="0" cy="0" r="4.5" fill="#e0f2fe"/>
-    <circle cx="64" cy="-66" r="5" fill="#22d3ee"/>
-    <circle cx="-78" cy="48" r="4.5" fill="#818cf8"/>
-    <circle cx="28" cy="48.5" r="4" fill="#34d399"/>
-    <circle cx="-46" cy="-79" r="3.5" fill="#94a3b8"/>
-    <circle cx="92" cy="18" r="3.5" fill="#38bdf8"/>
-    <text x="93" y="-62" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#67e8f9">AI</text>
-    <text x="-126" y="52" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#a5b4fc">OSS</text>
-  </g>
+  <!-- Subtle hairline meta row -->
+  <line x1="480" y1="268" x2="800" y2="268" stroke="#ffffff" stroke-opacity="0.1" stroke-width="1"/>
+  <text x="640" y="294" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, SF Pro Text, ui-monospace, Menlo, monospace" font-size="13" font-weight="500" fill="#71717a" letter-spacing="1.4">219 CURATED   ·   101 OPEN SOURCE   ·   7 CATEGORIES</text>
 </svg>

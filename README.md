@@ -1,26 +1,26 @@
 <p align="center">
   <a href="https://github.com/kyanoboi/web-tools-collection">
-    <img src="./assets/banner.svg" alt="KORE — 奇点索引 Banner" width="100%">
+    <img src="./assets/banner.svg" alt="Keeper — 偶得 Banner" width="100%">
   </a>
 </p>
 
 <p align="center">
-  <strong>English</strong> · <a href="./README_ZH.md">简体中文</a> · <a href="https://kyanoboi.github.io/web-tools-collection/">Launch KORE Index</a>
+  <strong>English</strong> · <a href="./README_ZH.md">简体中文</a> · <a href="https://kyanoboi.github.io/web-tools-collection/">Open Keeper</a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/kyanoboi/web-tools-collection/stargazers"><img src="https://img.shields.io/github/stars/kyanoboi/web-tools-collection?style=flat-square&color=22d3ee" alt="Stars"></a>
-  <img src="https://img.shields.io/badge/Nodes-219-0ea5e9?style=flat-square" alt="Resources count">
-  <img src="https://img.shields.io/badge/Open_Source-101-10b981?style=flat-square" alt="Open Source count">
-  <img src="https://img.shields.io/badge/Sectors-7-6366f1?style=flat-square" alt="Categories count">
+  <a href="https://github.com/kyanoboi/web-tools-collection/stargazers"><img src="https://img.shields.io/github/stars/kyanoboi/web-tools-collection?style=flat-square&color=1d1d1f" alt="Stars"></a>
+  <img src="https://img.shields.io/badge/Curated-219-2997ff?style=flat-square" alt="Resources count">
+  <img src="https://img.shields.io/badge/Open_Source-101-30d158?style=flat-square" alt="Open Source count">
+  <img src="https://img.shields.io/badge/Categories-7-6e6e73?style=flat-square" alt="Categories count">
   <a href="https://github.com/kyanoboi/web-tools-collection/actions/workflows/link-check.yml"><img src="https://github.com/kyanoboi/web-tools-collection/actions/workflows/link-check.yml/badge.svg" alt="Link Check"></a>
   <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-slate?style=flat-square" alt="License: MIT"></a>
   <a href="./CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square" alt="PRs Welcome"></a>
 </p>
 
-> **Signal over noise.** A precision-indexed grid of **219 AI systems, open-source engines, and sharp web utilities** — tagged, verified, and ready for instant lookup.
+> **Good finds. Worth keeping.** *219 AI tools, open-source apps, and thoughtful websites* — quietly curated, neatly tagged, and kept clean.
 
-⚡ **Fastest way to explore:** Open [KORE](https://kyanoboi.github.io/web-tools-collection/) — instant `⌘K` search, tag matrix, dark HUD UI, and local bookmarks.
+Browse the searchable directory at [Keeper](https://kyanoboi.github.io/web-tools-collection/) — press `⌘K` to find anything instantly.
 
 ---
 

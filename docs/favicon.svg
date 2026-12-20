@@ -1,61 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="KORE Logo">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Keeper K Logo">
   <defs>
-    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#050811"/>
-      <stop offset="55%" stop-color="#0b1325"/>
-      <stop offset="100%" stop-color="#111a34"/>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1e2028"/>
+      <stop offset="100%" stop-color="#090a0e"/>
     </linearGradient>
-    <radialGradient id="glowCyan" cx="82%" cy="18%" r="58%">
-      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.34"/>
-      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="glowIndigo" cx="15%" cy="88%" r="55%">
-      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.28"/>
-      <stop offset="100%" stop-color="#6366f1" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.82"/>
-      <stop offset="50%" stop-color="#6366f1" stop-opacity="0.5"/>
-      <stop offset="100%" stop-color="#10b981" stop-opacity="0.72"/>
-    </linearGradient>
-    <linearGradient id="stemGrad" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#f8fafc"/>
-      <stop offset="100%" stop-color="#94a3b8"/>
+    <linearGradient id="stem" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#d4d4d8"/>
     </linearGradient>
     <linearGradient id="armTop" x1="0%" y1="100%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#38bdf8"/>
-      <stop offset="55%" stop-color="#22d3ee"/>
-      <stop offset="100%" stop-color="#cffafe"/>
+      <stop offset="0%" stop-color="#e4e4e7"/>
+      <stop offset="100%" stop-color="#ffffff"/>
     </linearGradient>
     <linearGradient id="armBot" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#6366f1"/>
-      <stop offset="58%" stop-color="#818cf8"/>
-      <stop offset="100%" stop-color="#34d399"/>
-    </linearGradient>
-    <linearGradient id="nodeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#ffffff"/>
-      <stop offset="100%" stop-color="#22d3ee"/>
+      <stop offset="0%" stop-color="#71717a"/>
+      <stop offset="100%" stop-color="#a1a1aa"/>
     </linearGradient>
   </defs>
 
-  <!-- Obsidian container -->
-  <rect width="64" height="64" rx="13" fill="url(#bg)"/>
-  <rect width="64" height="64" rx="13" fill="url(#glowCyan)"/>
-  <rect width="64" height="64" rx="13" fill="url(#glowIndigo)"/>
-  <rect x="1" y="1" width="62" height="62" rx="12" fill="none" stroke="url(#borderGrad)" stroke-width="1.5"/>
+  <!-- Matte space-black squircle -->
+  <rect width="64" height="64" rx="15" fill="url(#bg)"/>
+  <rect x="0.75" y="0.75" width="62.5" height="62.5" rx="14.25" fill="none" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1"/>
 
-  <!-- Subtle corner ticks -->
-  <path d="M 7 12 L 7 7 L 12 7 M 52 7 L 57 7 L 57 12 M 7 52 L 7 57 L 12 57 M 52 57 L 57 57 L 57 52" fill="none" stroke="#22d3ee" stroke-opacity="0.32" stroke-width="1"/>
-
-  <!-- Left chamfered vertical pillar -->
-  <polygon points="13.5,17.5 17,14 23,14 23,50 13.5,50" fill="url(#stemGrad)"/>
-
-  <!-- Lower angular blade -->
-  <polygon points="26.5,33.5 36.2,33.5 49,50 38.6,50" fill="url(#armBot)"/>
-
-  <!-- Upper angular blade -->
-  <polygon points="26.5,30.5 38.6,14 49,14 36.2,30.5" fill="url(#armTop)"/>
-
-  <!-- Precision diamond data node in K aperture -->
-  <polygon points="48.5,27 53.5,32 48.5,37 43.5,32" fill="url(#nodeGrad)"/>
+  <!-- Sculptural minimalist K -->
+  <rect x="17.5" y="16" width="7.2" height="32" rx="1.6" fill="url(#stem)"/>
+  <polygon points="34.2,31.2 48.2,48 40.2,48 27.2,32.2" fill="url(#armBot)"/>
+  <polygon points="27.2,32.2 40.2,16 48.2,16 34.2,32.6" fill="url(#armTop)"/>
 </svg>
