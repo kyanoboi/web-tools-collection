@@ -213,6 +213,7 @@ Browser-based helpers for files, PDFs, media, networking, and daily work.
 | file-transfer-go | [GitHub](https://github.com/MatrixSeven/file-transfer-go) | WebRTC-based P2P encrypted file transfer tool written in Go. | `OSS` `Web` |
 | ntfy | [GitHub](https://github.com/binwiederhier/ntfy) | Simple HTTP-based pub-sub notification service for phones and desktops. | `OSS` `CLI` `Desktop` |
 | OpenSpeedy | [GitHub](https://github.com/game1024/OpenSpeedy) | Open-source game speed controller for Windows. | `OSS` `Desktop` |
+| ReMynd | [remyndai.com](https://remyndai.com) | Local photographic memory for your Mac and your AI agents. | Productivity |
 
 ---
 
