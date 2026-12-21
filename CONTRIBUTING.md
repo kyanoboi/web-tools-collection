@@ -1,15 +1,15 @@
 # Contributing / 参与贡献
 
-Thank you for helping make **Web Tools Collection** better for everyone!  
-感谢你帮助 **Web Tools Collection** 变得更好！
+Thank you for helping make **Keeper** better for everyone!  
+感谢你帮助 **Keeper · 偶得** 变得更好！
 
 ---
 
 ## English
 
 ### Ways to Contribute
-1. **Suggest a resource** via the [Submit a New Resource](https://github.com/kyanoboi/web-tools-collection/issues/new?template=submit-resource.yml) issue template.
-2. **Report a broken or discontinued link** via the [Broken Link Report](https://github.com/kyanoboi/web-tools-collection/issues/new?template=broken-link.yml) issue template.
+1. **Suggest a resource** via the [Submit a New Resource](https://github.com/kyanoboi/keeper/issues/new?template=submit-resource.yml) issue template.
+2. **Report a broken or discontinued link** via the [Broken Link Report](https://github.com/kyanoboi/keeper/issues/new?template=broken-link.yml) issue template.
 3. **Open a Pull Request** directly (recommended for fast merges!).
 
 ### How to Add a Resource via PR
@@ -45,8 +45,8 @@ Thank you for helping make **Web Tools Collection** better for everyone!
 ## 简体中文
 
 ### 参与方式
-1. 通过 [推荐新资源模板](https://github.com/kyanoboi/web-tools-collection/issues/new?template=submit-resource.yml) 提交网站。
-2. 通过 [失效链接反馈模板](https://github.com/kyanoboi/web-tools-collection/issues/new?template=broken-link.yml) 报告死链或停运项目。
+1. 通过 [推荐新资源模板](https://github.com/kyanoboi/keeper/issues/new?template=submit-resource.yml) 提交网站。
+2. 通过 [失效链接反馈模板](https://github.com/kyanoboi/keeper/issues/new?template=broken-link.yml) 报告死链或停运项目。
 3. 直接发起 **Pull Request**（最快合并！）。
 
 ### PR 添加步骤

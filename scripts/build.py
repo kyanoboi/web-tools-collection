@@ -102,7 +102,7 @@ def render_readme(data: dict, lang: str) -> str:
 
     # Banner
     lines.append('<p align="center">')
-    lines.append('  <a href="https://github.com/kyanoboi/web-tools-collection">')
+    lines.append(f'  <a href="https://github.com/{repo}">')
     lines.append('    <img src="./assets/banner.svg" alt="Keeper — 偶得 Banner" width="100%">')
     lines.append('  </a>')
     lines.append('</p>')

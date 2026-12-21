@@ -1,26 +1,26 @@
 <p align="center">
-  <a href="https://github.com/kyanoboi/web-tools-collection">
+  <a href="https://github.com/kyanoboi/keeper">
     <img src="./assets/banner.svg" alt="Keeper — 偶得 Banner" width="100%">
   </a>
 </p>
 
 <p align="center">
-  <a href="./README.md">English</a> · <strong>简体中文</strong> · <a href="https://kyanoboi.github.io/web-tools-collection/">打开偶得</a>
+  <a href="./README.md">English</a> · <strong>简体中文</strong> · <a href="https://kyanoboi.github.io/keeper/">打开偶得</a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/kyanoboi/web-tools-collection/stargazers"><img src="https://img.shields.io/github/stars/kyanoboi/web-tools-collection?style=flat-square&color=1d1d1f" alt="Stars"></a>
+  <a href="https://github.com/kyanoboi/keeper/stargazers"><img src="https://img.shields.io/github/stars/kyanoboi/keeper?style=flat-square&color=1d1d1f" alt="Stars"></a>
   <img src="https://img.shields.io/badge/Curated-219-2997ff?style=flat-square" alt="Resources count">
   <img src="https://img.shields.io/badge/Open_Source-101-30d158?style=flat-square" alt="Open Source count">
   <img src="https://img.shields.io/badge/Categories-7-6e6e73?style=flat-square" alt="Categories count">
-  <a href="https://github.com/kyanoboi/web-tools-collection/actions/workflows/link-check.yml"><img src="https://github.com/kyanoboi/web-tools-collection/actions/workflows/link-check.yml/badge.svg" alt="Link Check"></a>
+  <a href="https://github.com/kyanoboi/keeper/actions/workflows/link-check.yml"><img src="https://github.com/kyanoboi/keeper/actions/workflows/link-check.yml/badge.svg" alt="Link Check"></a>
   <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-slate?style=flat-square" alt="License: MIT"></a>
   <a href="./CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square" alt="PRs Welcome"></a>
 </p>
 
 > **好东西，值得留下来。** 收录 **219 个精选 AI 工具、开源项目与值得打开的网页**，删繁就简，随手可查。
 
-打开 [偶得](https://kyanoboi.github.io/web-tools-collection/) 体验更快的搜索与筛选，按下 `⌘K` 即可直达。
+打开 [偶得](https://kyanoboi.github.io/keeper/) 体验更快的搜索与筛选，按下 `⌘K` 即可直达。
 
 ---
 
@@ -461,7 +461,7 @@ UI 组件库、运行时、IDE、运维调试与开源工具。
 
 发现了好用的工具网站，或发现某个链接失效了？欢迎通过 **Issue 或 PR** 一起维护！
 
-- 通过 [GitHub Issue 模板](https://github.com/kyanoboi/web-tools-collection/issues/new/choose) 推荐新资源或反馈死链。
+- 通过 [GitHub Issue 模板](https://github.com/kyanoboi/keeper/issues/new/choose) 推荐新资源或反馈死链。
 - 也可直接编辑 [`data/resources.json`](./data/resources.json)，运行 `python3 scripts/build.py` 自动同步生成 `README.md`、`README_ZH.md` 与网页导航数据。
 - 详情请查看 [CONTRIBUTING.md](./CONTRIBUTING.md)。
 
@@ -469,8 +469,8 @@ UI 组件库、运行时、IDE、运维调试与开源工具。
 
 ## 📈 Star History
 
-<a href="https://star-history.com/#kyanoboi/web-tools-collection&Date">
-  <img src="https://api.star-history.com/svg?repos=kyanoboi/web-tools-collection&type=Date" alt="Star History Chart" width="100%">
+<a href="https://star-history.com/#kyanoboi/keeper&Date">
+  <img src="https://api.star-history.com/svg?repos=kyanoboi/keeper&type=Date" alt="Star History Chart" width="100%">
 </a>
 
 > 本仓库采用 [MIT License](./LICENSE) 开源协议。最近更新：**2026-12-19**。如果这份合集帮到了你，欢迎点个 ⭐ Star 支持！
