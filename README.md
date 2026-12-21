@@ -1,26 +1,26 @@
 <p align="center">
-  <a href="https://github.com/kyanoboi/web-tools-collection">
+  <a href="https://github.com/kyanoboi/keeper">
     <img src="./assets/banner.svg" alt="Keeper — 偶得 Banner" width="100%">
   </a>
 </p>
 
 <p align="center">
-  <strong>English</strong> · <a href="./README_ZH.md">简体中文</a> · <a href="https://kyanoboi.github.io/web-tools-collection/">Open Keeper</a>
+  <strong>English</strong> · <a href="./README_ZH.md">简体中文</a> · <a href="https://kyanoboi.github.io/keeper/">Open Keeper</a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/kyanoboi/web-tools-collection/stargazers"><img src="https://img.shields.io/github/stars/kyanoboi/web-tools-collection?style=flat-square&color=1d1d1f" alt="Stars"></a>
+  <a href="https://github.com/kyanoboi/keeper/stargazers"><img src="https://img.shields.io/github/stars/kyanoboi/keeper?style=flat-square&color=1d1d1f" alt="Stars"></a>
   <img src="https://img.shields.io/badge/Curated-219-2997ff?style=flat-square" alt="Resources count">
   <img src="https://img.shields.io/badge/Open_Source-101-30d158?style=flat-square" alt="Open Source count">
   <img src="https://img.shields.io/badge/Categories-7-6e6e73?style=flat-square" alt="Categories count">
-  <a href="https://github.com/kyanoboi/web-tools-collection/actions/workflows/link-check.yml"><img src="https://github.com/kyanoboi/web-tools-collection/actions/workflows/link-check.yml/badge.svg" alt="Link Check"></a>
+  <a href="https://github.com/kyanoboi/keeper/actions/workflows/link-check.yml"><img src="https://github.com/kyanoboi/keeper/actions/workflows/link-check.yml/badge.svg" alt="Link Check"></a>
   <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-slate?style=flat-square" alt="License: MIT"></a>
   <a href="./CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square" alt="PRs Welcome"></a>
 </p>
 
 > **Good finds. Worth keeping.** *219 AI tools, open-source apps, and thoughtful websites* — quietly curated, neatly tagged, and kept clean.
 
-Browse the searchable directory at [Keeper](https://kyanoboi.github.io/web-tools-collection/) — press `⌘K` to find anything instantly.
+Browse the searchable directory at [Keeper](https://kyanoboi.github.io/keeper/) — press `⌘K` to find anything instantly.
 
 ---
 
@@ -461,7 +461,7 @@ Delightful interactive sites, retro emulators, stories, and curiosities.
 
 Found an awesome web tool or spotted a broken link? Both **PRs and Issues** are welcome!
 
-- Submit a new tool via [GitHub Issue](https://github.com/kyanoboi/web-tools-collection/issues/new/choose) or open a Pull Request.
+- Submit a new tool via [GitHub Issue](https://github.com/kyanoboi/keeper/issues/new/choose) or open a Pull Request.
 - Add your entry to [`data/resources.json`](./data/resources.json) and run `python3 scripts/build.py` to regenerate `README.md`, `README_ZH.md`, and the web directory.
 - Read the full guidelines in [CONTRIBUTING.md](./CONTRIBUTING.md).
 
@@ -469,8 +469,8 @@ Found an awesome web tool or spotted a broken link? Both **PRs and Issues** are 
 
 ## 📈 Star History
 
-<a href="https://star-history.com/#kyanoboi/web-tools-collection&Date">
-  <img src="https://api.star-history.com/svg?repos=kyanoboi/web-tools-collection&type=Date" alt="Star History Chart" width="100%">
+<a href="https://star-history.com/#kyanoboi/keeper&Date">
+  <img src="https://api.star-history.com/svg?repos=kyanoboi/keeper&type=Date" alt="Star History Chart" width="100%">
 </a>
 
 > Licensed under the [MIT License](./LICENSE). Last updated: **2026-12-19**. If this collection saves you time, consider giving it a ⭐!
